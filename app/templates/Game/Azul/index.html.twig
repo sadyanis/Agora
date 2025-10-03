@@ -1,0 +1,122 @@
+{% set nb_players = game.players|length %}
+{% set players = game.players %}
+{% set indexPlayer = players|keys|filter(key => players[key].username == player.username)|first %}
+{% set playerID = players[indexPlayer].id%}
+{% set personalBoardID = personalBoard.id %}
+{% set personalBoards = personalBoards %}
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Azul game</title>
+    <link rel="stylesheet" href="{{ asset('styles/Games/AZUL/style.css')  }}">
+</head>
+
+<body>
+    <nav>
+        <div id="logo">
+            <img src="{{ asset('images/azul_logo.png') }}" alt="logo">
+        </div>
+        <button id="rules-btn" class="btn secondary button">Règles</button>
+    </nav>
+
+    <div id="game-board">
+        <div id="factories-area" >
+            <div id="factories">
+                {% set nb_factories = players|length == 2 ? 5 : (players|length == 3 ? 7 : 9) %}
+                {% for i in 1..nb_factories %}
+                <div id="factory-{{ i }}" class="facto factory">
+                <div class="tile-left"></div>
+                <div class="tile-right"></div>
+             </div>
+                {% endfor %}
+    </div>
+
+
+            <div class="center-factory facto" id="center-factory">
+                <div id="tile-1" class="tile color-one"></div>
+            </div>
+        </div>
+
+        <div id="playerboards">
+            <div id="players">
+                {% for player in players %}
+                    <div class="player">
+                        <h3 id="score-p{{ loop.index }}" class="score">{{ player.score }} points</h3>
+                        <button id="player{{ loop.index }}" class="button {% if loop.index == 1 %}actual{% endif %}">{{ player.username}}</button>
+                    </div>
+                {% endfor %}
+            </div>
+
+            <div id="playerboard">
+                <div class="matrices">
+                    <div id="semiMatrix" class="matrix"></div>
+                    <div id="fullMatrix" class="matrix"></div>
+                </div>
+                <div id="points">
+                    {% for i in 1..7 %}
+                        <div id="door{{ i }}" class="door"></div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="rules-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Règles d'Azul</h2>
+            <div class="rules-content">
+                <p>Azul est un jeu de placement de tuiles où les joueurs collectent des tuiles colorées pour les placer sur leurs plateaux de jeu personnels.</p>
+                <h3>Déroulement du jeu :</h3>
+                <ol>
+                    <li>À votre tour, prenez toutes les tuiles d'une couleur depuis n'importe quel présentoir d'usine ou le centre.</li>
+                    <li>Placez les tuiles collectées sur l'une des lignes de motifs de votre plateau de joueur.</li>
+                    <li>Lorsque toutes les tuiles ont été prises, le tour se termine et le calcul des points a lieu.</li>
+                    <li>Le jeu se termine après le tour où au moins un joueur a complété une rangée horizontale.</li>
+                </ol>
+                <h3>Calcul des points :</h3>
+                <ul>
+                    <li>Complétez une rangée : Marquez des points en fonction des tuiles connectées.</li>
+                    <li>Pénalités pour les tuiles tombées sur la ligne du sol.</li>
+                    <li>Points bonus pour avoir complété des ensembles et des motifs.</li>
+                </ul>
+            </div>
+        </div>
+        
+    </div>
+    <script>
+    const gameId = {{ game.id }};
+    let playerID = {{ playerID }};
+    let personalBoardID = {{ personalBoardID }};
+    let personalBoards = [];
+    {% for personalBoard in personalBoards %}
+        personalBoards.push({
+            id: {{ personalBoard.id }} // L'ID du plateau personnel
+        });
+    {% endfor %}
+    console.log("Personal Boards:", personalBoards);
+
+    let playerUsername = "{{ player.username }}";
+    // Initialisation d'un tableau vide pour les joueurs
+    const players = [];
+    {% for player in players %}
+        players.push({
+            id: {{ player.id }},                // L'ID du joueur
+            username: "{{ player.username }}",  // Le nom du joueur
+            score: {{ player.score }},           // Le score du joueur
+            turn: {{ player.isTurnOfPlayer() ? player.isTurnOfPlayer() : 0 }} // Indique si c'est le tour du joueur
+        });
+
+    {% endfor %}
+    let turn = players[{{ indexPlayer }}].turn; // Indique si c'est le tour du joueur actuel
+
+    // Afficher les joueurs dans la console pour vérifier
+    console.log("Players:", players);
+    </script>
+    <script src="{{ asset('resourcesGames/AZUL/script.js')}}"></script>
+</body>
+
+</html>

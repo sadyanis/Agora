@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for /app/src/Service/Game/Glenmore</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../../../_css/bootstrap.min.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../../../_css/nv.d3.min.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../../../_css/style.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../../../_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="../../../index.html">/app/src</a></li>
+         <li class="breadcrumb-item"><a href="../../index.html">Service</a></li>
+         <li class="breadcrumb-item"><a href="../index.html">Game</a></li>
+         <li class="breadcrumb-item"><a href="index.html">Glenmore</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="GLMGameManagerService.php.html#22">App\Service\Game\Glenmore\GLMGameManagerService</a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#36">App\Service\Game\Glenmore\TileGLMService</a></td><td class="text-right">69%</td></tr>
+       <tr><td><a href="WarehouseGLMService.php.html#19">App\Service\Game\Glenmore\WarehouseGLMService</a></td><td class="text-right">79%</td></tr>
+       <tr><td><a href="GLMService.php.html#28">App\Service\Game\Glenmore\GLMService</a></td><td class="text-right">82%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="TileGLMService.php.html#36">App\Service\Game\Glenmore\TileGLMService</a></td><td class="text-right">2870</td></tr>
+       <tr><td><a href="GLMService.php.html#28">App\Service\Game\Glenmore\GLMService</a></td><td class="text-right">170</td></tr>
+       <tr><td><a href="GLMGameManagerService.php.html#22">App\Service\Game\Glenmore\GLMGameManagerService</a></td><td class="text-right">40</td></tr>
+       <tr><td><a href="WarehouseGLMService.php.html#19">App\Service\Game\Glenmore\WarehouseGLMService</a></td><td class="text-right">37</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="GLMGameManagerService.php.html#122"><abbr title="App\Service\Game\Glenmore\GLMGameManagerService::deletePlayer">deletePlayer</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GLMGameManagerService.php.html#147"><abbr title="App\Service\Game\Glenmore\GLMGameManagerService::deleteGame">deleteGame</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GLMService.php.html#67"><abbr title="App\Service\Game\Glenmore\GLMService::getTilesFromGame">getTilesFromGame</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GLMService.php.html#683"><abbr title="App\Service\Game\Glenmore\GLMService::initializeBot">initializeBot</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GLMService.php.html#863"><abbr title="App\Service\Game\Glenmore\GLMService::manageBotAction">manageBotAction</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#579"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourceForIonaAbbey">selectResourceForIonaAbbey</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#603"><abbr title="App\Service\Game\Glenmore\TileGLMService::validateTakingOfResourcesForIonaAbbey">validateTakingOfResourcesForIonaAbbey</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#638"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourcesFromTileToBuy">selectResourcesFromTileToBuy</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#657"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourcesFromTileToSellResource">selectResourcesFromTileToSellResource</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#717"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourcesFromTileToActivate">selectResourcesFromTileToActivate</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#856"><abbr title="App\Service\Game\Glenmore\TileGLMService::chooseTileToActivate">chooseTileToActivate</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#872"><abbr title="App\Service\Game\Glenmore\TileGLMService::moveVillager">moveVillager</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1142"><abbr title="App\Service\Game\Glenmore\TileGLMService::buyTavern">buyTavern</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1514"><abbr title="App\Service\Game\Glenmore\TileGLMService::placeVillagerOntoTile">placeVillagerOntoTile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1569"><abbr title="App\Service\Game\Glenmore\TileGLMService::getTargetedTile">getTargetedTile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1626"><abbr title="App\Service\Game\Glenmore\TileGLMService::canPickThisResource">canPickThisResource</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1708"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourceForFair">selectResourceForFair</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1730"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourceForGrocer">selectResourceForGrocer</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1750"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourceForLochOich">selectResourceForLochOich</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1804"><abbr title="App\Service\Game\Glenmore\TileGLMService::buyLochOich">buyLochOich</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1915"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectOneResourceOnPlayerTile">selectOneResourceOnPlayerTile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#737"><abbr title="App\Service\Game\Glenmore\TileGLMService::buyTile">buyTile</abbr></a></td><td class="text-right">16%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1940"><abbr title="App\Service\Game\Glenmore\TileGLMService::createSelectedResources">createSelectedResources</abbr></a></td><td class="text-right">51%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1986"><abbr title="App\Service\Game\Glenmore\TileGLMService::canPlaceTileDependingOnRiver">canPlaceTileDependingOnRiver</abbr></a></td><td class="text-right">60%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#2008"><abbr title="App\Service\Game\Glenmore\TileGLMService::canPlaceTileDependingOnRoad">canPlaceTileDependingOnRoad</abbr></a></td><td class="text-right">60%</td></tr>
+       <tr><td><a href="GLMService.php.html#183"><abbr title="App\Service\Game\Glenmore\GLMService::manageEndOfRound">manageEndOfRound</abbr></a></td><td class="text-right">62%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1197"><abbr title="App\Service\Game\Glenmore\TileGLMService::verifyRoadAndRiverConstraints">verifyRoadAndRiverConstraints</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="WarehouseGLMService.php.html#87"><abbr title="App\Service\Game\Glenmore\WarehouseGLMService::buyResourceFromWarehouse">buyResourceFromWarehouse</abbr></a></td><td class="text-right">67%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1645"><abbr title="App\Service\Game\Glenmore\TileGLMService::manageAdjacentTiles">manageAdjacentTiles</abbr></a></td><td class="text-right">68%</td></tr>
+       <tr><td><a href="GLMService.php.html#124"><abbr title="App\Service\Game\Glenmore\GLMService::isInMovementPhase">isInMovementPhase</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="GLMService.php.html#663"><abbr title="App\Service\Game\Glenmore\GLMService::clearMovementPoints">clearMovementPoints</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1033"><abbr title="App\Service\Game\Glenmore\TileGLMService::setPlaceTileAlreadySelected">setPlaceTileAlreadySelected</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#962"><abbr title="App\Service\Game\Glenmore\TileGLMService::assignTileToPlayer">assignTileToPlayer</abbr></a></td><td class="text-right">82%</td></tr>
+       <tr><td><a href="DataManagementGLMService.php.html#232"><abbr title="App\Service\Game\Glenmore\DataManagementGLMService::addTile">addTile</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="DataManagementGLMService.php.html#254"><abbr title="App\Service\Game\Glenmore\DataManagementGLMService::addPawn">addPawn</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1335"><abbr title="App\Service\Game\Glenmore\TileGLMService::addSelectedResourcesFromTileWithCost">addSelectedResourcesFromTileWithCost</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#477"><abbr title="App\Service\Game\Glenmore\TileGLMService::activateBonus">activateBonus</abbr></a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="GLMGameManagerService.php.html#175"><abbr title="App\Service\Game\Glenmore\GLMGameManagerService::launchGame">launchGame</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="GLMService.php.html#601"><abbr title="App\Service\Game\Glenmore\GLMService::computePointsWithMoney">computePointsWithMoney</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#904"><abbr title="App\Service\Game\Glenmore\TileGLMService::removeVillager">removeVillager</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="GLMGameManagerService.php.html#77"><abbr title="App\Service\Game\Glenmore\GLMGameManagerService::createPlayer">createPlayer</abbr></a></td><td class="text-right">88%</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1092"><abbr title="App\Service\Game\Glenmore\TileGLMService::retrieveVillagerFromTile">retrieveVillagerFromTile</abbr></a></td><td class="text-right">88%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="TileGLMService.php.html#737"><abbr title="App\Service\Game\Glenmore\TileGLMService::buyTile">buyTile</abbr></a></td><td class="text-right">94</td></tr>
+       <tr><td><a href="TileGLMService.php.html#603"><abbr title="App\Service\Game\Glenmore\TileGLMService::validateTakingOfResourcesForIonaAbbey">validateTakingOfResourcesForIonaAbbey</abbr></a></td><td class="text-right">56</td></tr>
+       <tr><td><a href="GLMGameManagerService.php.html#147"><abbr title="App\Service\Game\Glenmore\GLMGameManagerService::deleteGame">deleteGame</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="GLMService.php.html#863"><abbr title="App\Service\Game\Glenmore\GLMService::manageBotAction">manageBotAction</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="TileGLMService.php.html#657"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourcesFromTileToSellResource">selectResourcesFromTileToSellResource</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1804"><abbr title="App\Service\Game\Glenmore\TileGLMService::buyLochOich">buyLochOich</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="WarehouseGLMService.php.html#87"><abbr title="App\Service\Game\Glenmore\WarehouseGLMService::buyResourceFromWarehouse">buyResourceFromWarehouse</abbr></a></td><td class="text-right">29</td></tr>
+       <tr><td><a href="TileGLMService.php.html#477"><abbr title="App\Service\Game\Glenmore\TileGLMService::activateBonus">activateBonus</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="GLMGameManagerService.php.html#122"><abbr title="App\Service\Game\Glenmore\GLMGameManagerService::deletePlayer">deletePlayer</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="TileGLMService.php.html#872"><abbr title="App\Service\Game\Glenmore\TileGLMService::moveVillager">moveVillager</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1142"><abbr title="App\Service\Game\Glenmore\TileGLMService::buyTavern">buyTavern</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1514"><abbr title="App\Service\Game\Glenmore\TileGLMService::placeVillagerOntoTile">placeVillagerOntoTile</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1626"><abbr title="App\Service\Game\Glenmore\TileGLMService::canPickThisResource">canPickThisResource</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1645"><abbr title="App\Service\Game\Glenmore\TileGLMService::manageAdjacentTiles">manageAdjacentTiles</abbr></a></td><td class="text-right">13</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1986"><abbr title="App\Service\Game\Glenmore\TileGLMService::canPlaceTileDependingOnRiver">canPlaceTileDependingOnRiver</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="TileGLMService.php.html#2008"><abbr title="App\Service\Game\Glenmore\TileGLMService::canPlaceTileDependingOnRoad">canPlaceTileDependingOnRoad</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1335"><abbr title="App\Service\Game\Glenmore\TileGLMService::addSelectedResourcesFromTileWithCost">addSelectedResourcesFromTileWithCost</abbr></a></td><td class="text-right">11</td></tr>
+       <tr><td><a href="GLMService.php.html#183"><abbr title="App\Service\Game\Glenmore\GLMService::manageEndOfRound">manageEndOfRound</abbr></a></td><td class="text-right">11</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1197"><abbr title="App\Service\Game\Glenmore\TileGLMService::verifyRoadAndRiverConstraints">verifyRoadAndRiverConstraints</abbr></a></td><td class="text-right">10</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1940"><abbr title="App\Service\Game\Glenmore\TileGLMService::createSelectedResources">createSelectedResources</abbr></a></td><td class="text-right">7</td></tr>
+       <tr><td><a href="TileGLMService.php.html#962"><abbr title="App\Service\Game\Glenmore\TileGLMService::assignTileToPlayer">assignTileToPlayer</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="TileGLMService.php.html#579"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourceForIonaAbbey">selectResourceForIonaAbbey</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1708"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourceForFair">selectResourceForFair</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1730"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourceForGrocer">selectResourceForGrocer</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1750"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectResourceForLochOich">selectResourceForLochOich</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1915"><abbr title="App\Service\Game\Glenmore\TileGLMService::selectOneResourceOnPlayerTile">selectOneResourceOnPlayerTile</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="GLMGameManagerService.php.html#77"><abbr title="App\Service\Game\Glenmore\GLMGameManagerService::createPlayer">createPlayer</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1033"><abbr title="App\Service\Game\Glenmore\TileGLMService::setPlaceTileAlreadySelected">setPlaceTileAlreadySelected</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="DataManagementGLMService.php.html#232"><abbr title="App\Service\Game\Glenmore\DataManagementGLMService::addTile">addTile</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="DataManagementGLMService.php.html#254"><abbr title="App\Service\Game\Glenmore\DataManagementGLMService::addPawn">addPawn</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="GLMGameManagerService.php.html#175"><abbr title="App\Service\Game\Glenmore\GLMGameManagerService::launchGame">launchGame</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="TileGLMService.php.html#904"><abbr title="App\Service\Game\Glenmore\TileGLMService::removeVillager">removeVillager</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="GLMService.php.html#663"><abbr title="App\Service\Game\Glenmore\GLMService::clearMovementPoints">clearMovementPoints</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="GLMService.php.html#601"><abbr title="App\Service\Game\Glenmore\GLMService::computePointsWithMoney">computePointsWithMoney</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="TileGLMService.php.html#1092"><abbr title="App\Service\Game\Glenmore\TileGLMService::retrieveVillagerFromTile">retrieveVillagerFromTile</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="GLMService.php.html#124"><abbr title="App\Service\Game\Glenmore\GLMService::isInMovementPhase">isInMovementPhase</abbr></a></td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 9.2.31</a> using <a href="https://secure.php.net/" target="_top">PHP 8.3.4</a> and <a href="https://phpunit.de/">PHPUnit 9.6.17</a> at Fri May 23 11:38:50 UTC 2025.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="../../../_js/jquery.min.js?v=9.2.31" type="text/javascript"></script>
+  <script src="../../../_js/d3.min.js?v=9.2.31" type="text/javascript"></script>
+  <script src="../../../_js/nv.d3.min.js?v=9.2.31" type="text/javascript"></script>
+  <script type="text/javascript">
+$(document).ready(function() {
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#classCoverageDistribution svg')
+      .datum(getCoverageDistributionData([0,0,0,0,0,0,0,2,1,1,1,1], "Class Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#methodCoverageDistribution svg')
+      .datum(getCoverageDistributionData([21,0,1,0,0,0,1,6,2,11,13,88], "Method Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getCoverageDistributionData(data, label) {
+    var labels = [
+      '0%',
+      '0-10%',
+      '10-20%',
+      '20-30%',
+      '30-40%',
+      '40-50%',
+      '50-60%',
+      '60-70%',
+      '70-80%',
+      '80-90%',
+      '90-100%',
+      '100%'
+    ];
+    var values = [];
+    $.each(labels, function(key) {
+      values.push({x: labels[key], y: data[key]});
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Cyclomatic Complexity');
+
+    d3.select('#classComplexity svg')
+      .datum(getComplexityData([[100,58,"<a href=\"CardGLMService.php.html#21\">App\\Service\\Game\\Glenmore\\CardGLMService<\/a>"],[98.4,29,"<a href=\"DataManagementGLMService.php.html#21\">App\\Service\\Game\\Glenmore\\DataManagementGLMService<\/a>"],[66.36363636363637,22,"<a href=\"GLMGameManagerService.php.html#22\">App\\Service\\Game\\Glenmore\\GLMGameManagerService<\/a>"],[82.0754716981132,106,"<a href=\"GLMService.php.html#28\">App\\Service\\Game\\Glenmore\\GLMService<\/a>"],[69.57383548067394,302,"<a href=\"TileGLMService.php.html#36\">App\\Service\\Game\\Glenmore\\TileGLMService<\/a>"],[79.34782608695652,30,"<a href=\"WarehouseGLMService.php.html#19\">App\\Service\\Game\\Glenmore\\WarehouseGLMService<\/a>"]], 'Class Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Method Complexity');
+
+    d3.select('#methodComplexity svg')
+      .datum(getComplexityData([[100,1,"<a href=\"CardGLMService.php.html#23\">App\\Service\\Game\\Glenmore\\CardGLMService::__construct<\/a>"],[100,3,"<a href=\"CardGLMService.php.html#35\">App\\Service\\Game\\Glenmore\\CardGLMService::applyCastleOfMey<\/a>"],[100,4,"<a href=\"CardGLMService.php.html#52\">App\\Service\\Game\\Glenmore\\CardGLMService::applyLochNess<\/a>"],[100,8,"<a href=\"CardGLMService.php.html#76\">App\\Service\\Game\\Glenmore\\CardGLMService::buyCardManagement<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#111\">App\\Service\\Game\\Glenmore\\CardGLMService::applyIonaAbbey<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#127\">App\\Service\\Game\\Glenmore\\CardGLMService::applyDuartCastle<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#143\">App\\Service\\Game\\Glenmore\\CardGLMService::applyLochMorar<\/a>"],[100,5,"<a href=\"CardGLMService.php.html#160\">App\\Service\\Game\\Glenmore\\CardGLMService::selectResourceForLochLochy<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#199\">App\\Service\\Game\\Glenmore\\CardGLMService::clearCreatedResources<\/a>"],[100,4,"<a href=\"CardGLMService.php.html#213\">App\\Service\\Game\\Glenmore\\CardGLMService::validateTakingOfResourcesForLochLochy<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#240\">App\\Service\\Game\\Glenmore\\CardGLMService::applyCastleMoil<\/a>"],[100,7,"<a href=\"CardGLMService.php.html#254\">App\\Service\\Game\\Glenmore\\CardGLMService::applyEndGameCard<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#287\">App\\Service\\Game\\Glenmore\\CardGLMService::applyDonanCastle<\/a>"],[100,3,"<a href=\"CardGLMService.php.html#297\">App\\Service\\Game\\Glenmore\\CardGLMService::applyCastleStalker<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#316\">App\\Service\\Game\\Glenmore\\CardGLMService::giveWhisky<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#336\">App\\Service\\Game\\Glenmore\\CardGLMService::applyArmadaleCastle<\/a>"],[100,6,"<a href=\"CardGLMService.php.html#348\">App\\Service\\Game\\Glenmore\\CardGLMService::applyLochShiel<\/a>"],[100,1,"<a href=\"CardGLMService.php.html#371\">App\\Service\\Game\\Glenmore\\CardGLMService::applyLochLochy<\/a>"],[100,8,"<a href=\"CardGLMService.php.html#381\">App\\Service\\Game\\Glenmore\\CardGLMService::getActivableTilesWithLochNess<\/a>"],[100,1,"<a href=\"DataManagementGLMService.php.html#23\">App\\Service\\Game\\Glenmore\\DataManagementGLMService::__construct<\/a>"],[100,4,"<a href=\"DataManagementGLMService.php.html#34\">App\\Service\\Game\\Glenmore\\DataManagementGLMService::getWhiskyCount<\/a>"],[100,2,"<a href=\"DataManagementGLMService.php.html#55\">App\\Service\\Game\\Glenmore\\DataManagementGLMService::getPlayersResourcesData<\/a>"],[100,4,"<a href=\"DataManagementGLMService.php.html#77\">App\\Service\\Game\\Glenmore\\DataManagementGLMService::createBoardBoxes<\/a>"],[100,1,"<a href=\"DataManagementGLMService.php.html#99\">App\\Service\\Game\\Glenmore\\DataManagementGLMService::organizeMainBoardRows<\/a>"],[100,9,"<a href=\"DataManagementGLMService.php.html#141\">App\\Service\\Game\\Glenmore\\DataManagementGLMService::organizePersonalBoardRows<\/a>"],[83.33333333333334,4,"<a href=\"DataManagementGLMService.php.html#232\">App\\Service\\Game\\Glenmore\\DataManagementGLMService::addTile<\/a>"],[83.33333333333334,4,"<a href=\"DataManagementGLMService.php.html#254\">App\\Service\\Game\\Glenmore\\DataManagementGLMService::addPawn<\/a>"],[100,1,"<a href=\"GLMGameManagerService.php.html#24\">App\\Service\\Game\\Glenmore\\GLMGameManagerService::__construct<\/a>"],[100,1,"<a href=\"GLMGameManagerService.php.html#36\">App\\Service\\Game\\Glenmore\\GLMGameManagerService::createGame<\/a>"],[88.23529411764706,5,"<a href=\"GLMGameManagerService.php.html#77\">App\\Service\\Game\\Glenmore\\GLMGameManagerService::createPlayer<\/a>"],[0,4,"<a href=\"GLMGameManagerService.php.html#122\">App\\Service\\Game\\Glenmore\\GLMGameManagerService::deletePlayer<\/a>"],[0,5,"<a href=\"GLMGameManagerService.php.html#147\">App\\Service\\Game\\Glenmore\\GLMGameManagerService::deleteGame<\/a>"],[85.71428571428571,4,"<a href=\"GLMGameManagerService.php.html#175\">App\\Service\\Game\\Glenmore\\GLMGameManagerService::launchGame<\/a>"],[100,2,"<a href=\"GLMGameManagerService.php.html#196\">App\\Service\\Game\\Glenmore\\GLMGameManagerService::getGameGlenmoreFromGame<\/a>"],[100,1,"<a href=\"GLMService.php.html#30\">App\\Service\\Game\\Glenmore\\GLMService::__construct<\/a>"],[100,1,"<a href=\"GLMService.php.html#44\">App\\Service\\Game\\Glenmore\\GLMService::getActivePlayer<\/a>"],[100,1,"<a href=\"GLMService.php.html#56\">App\\Service\\Game\\Glenmore\\GLMService::getPlayerFromNameAndGame<\/a>"],[0,1,"<a href=\"GLMService.php.html#67\">App\\Service\\Game\\Glenmore\\GLMService::getTilesFromGame<\/a>"],[100,1,"<a href=\"GLMService.php.html#77\">App\\Service\\Game\\Glenmore\\GLMService::isGameEnded<\/a>"],[100,8,"<a href=\"GLMService.php.html#87\">App\\Service\\Game\\Glenmore\\GLMService::getWinner<\/a>"],[75,2,"<a href=\"GLMService.php.html#124\">App\\Service\\Game\\Glenmore\\GLMService::isInMovementPhase<\/a>"],[100,2,"<a href=\"GLMService.php.html#138\">App\\Service\\Game\\Glenmore\\GLMService::isInBuyingPhase<\/a>"],[100,2,"<a href=\"GLMService.php.html#152\">App\\Service\\Game\\Glenmore\\GLMService::isInSellingPhase<\/a>"],[100,2,"<a href=\"GLMService.php.html#166\">App\\Service\\Game\\Glenmore\\GLMService::isInActivationPhase<\/a>"],[62.96296296296296,8,"<a href=\"GLMService.php.html#183\">App\\Service\\Game\\Glenmore\\GLMService::manageEndOfRound<\/a>"],[100,5,"<a href=\"GLMService.php.html#232\">App\\Service\\Game\\Glenmore\\GLMService::calculatePoints<\/a>"],[93.93939393939394,11,"<a href=\"GLMService.php.html#257\">App\\Service\\Game\\Glenmore\\GLMService::endRoundOfPlayer<\/a>"],[100,1,"<a href=\"GLMService.php.html#308\">App\\Service\\Game\\Glenmore\\GLMService::setPhase<\/a>"],[100,1,"<a href=\"GLMService.php.html#321\">App\\Service\\Game\\Glenmore\\GLMService::setPreviousPhase<\/a>"],[100,1,"<a href=\"GLMService.php.html#334\">App\\Service\\Game\\Glenmore\\GLMService::calculatePointsAtEndOfLevel<\/a>"],[100,1,"<a href=\"GLMService.php.html#354\">App\\Service\\Game\\Glenmore\\GLMService::calculatePointsAtEndOfGame<\/a>"],[96.15384615384616,5,"<a href=\"GLMService.php.html#374\">App\\Service\\Game\\Glenmore\\GLMService::initializeNewGame<\/a>"],[94.44444444444444,6,"<a href=\"GLMService.php.html#446\">App\\Service\\Game\\Glenmore\\GLMService::getSortedListResource<\/a>"],[90,2,"<a href=\"GLMService.php.html#480\">App\\Service\\Game\\Glenmore\\GLMService::getPointsPerDifference<\/a>"],[94.44444444444444,6,"<a href=\"GLMService.php.html#501\">App\\Service\\Game\\Glenmore\\GLMService::getSortedListLeader<\/a>"],[91.66666666666666,3,"<a href=\"GLMService.php.html#534\">App\\Service\\Game\\Glenmore\\GLMService::getSortedListCard<\/a>"],[91.66666666666666,3,"<a href=\"GLMService.php.html#558\">App\\Service\\Game\\Glenmore\\GLMService::getSortedListTile<\/a>"],[100,2,"<a href=\"GLMService.php.html#582\">App\\Service\\Game\\Glenmore\\GLMService::computePoints<\/a>"],[85.71428571428571,3,"<a href=\"GLMService.php.html#601\">App\\Service\\Game\\Glenmore\\GLMService::computePointsWithMoney<\/a>"],[100,2,"<a href=\"GLMService.php.html#621\">App\\Service\\Game\\Glenmore\\GLMService::retrievePoints<\/a>"],[100,1,"<a href=\"GLMService.php.html#641\">App\\Service\\Game\\Glenmore\\GLMService::addWarehouseLineToWarehouse<\/a>"],[75,3,"<a href=\"GLMService.php.html#663\">App\\Service\\Game\\Glenmore\\GLMService::clearMovementPoints<\/a>"],[0,1,"<a href=\"GLMService.php.html#683\">App\\Service\\Game\\Glenmore\\GLMService::initializeBot<\/a>"],[90,2,"<a href=\"GLMService.php.html#718\">App\\Service\\Game\\Glenmore\\GLMService::initializeNewTile<\/a>"],[100,1,"<a href=\"GLMService.php.html#745\">App\\Service\\Game\\Glenmore\\GLMService::initializePlayerBoard<\/a>"],[100,1,"<a href=\"GLMService.php.html#772\">App\\Service\\Game\\Glenmore\\GLMService::initializePawn<\/a>"],[100,2,"<a href=\"GLMService.php.html#786\">App\\Service\\Game\\Glenmore\\GLMService::initializeWarehouse<\/a>"],[91.66666666666666,5,"<a href=\"GLMService.php.html#829\">App\\Service\\Game\\Glenmore\\GLMService::initializeDraws<\/a>"],[0,5,"<a href=\"GLMService.php.html#863\">App\\Service\\Game\\Glenmore\\GLMService::manageBotAction<\/a>"],[100,4,"<a href=\"GLMService.php.html#904\">App\\Service\\Game\\Glenmore\\GLMService::getNumberOfPlayerResources<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#38\">App\\Service\\Game\\Glenmore\\TileGLMService::__construct<\/a>"],[100,5,"<a href=\"TileGLMService.php.html#54\">App\\Service\\Game\\Glenmore\\TileGLMService::getAmountOfTileToReplace<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#80\">App\\Service\\Game\\Glenmore\\TileGLMService::hasActivationCost<\/a>"],[100,4,"<a href=\"TileGLMService.php.html#90\">App\\Service\\Game\\Glenmore\\TileGLMService::hasBuyCost<\/a>"],[100,3,"<a href=\"TileGLMService.php.html#110\">App\\Service\\Game\\Glenmore\\TileGLMService::getActiveDrawTile<\/a>"],[100,15,"<a href=\"TileGLMService.php.html#129\">App\\Service\\Game\\Glenmore\\TileGLMService::getActivableTiles<\/a>"],[100,2,"<a href=\"TileGLMService.php.html#189\">App\\Service\\Game\\Glenmore\\TileGLMService::canPlaceTile<\/a>"],[100,9,"<a href=\"TileGLMService.php.html#225\">App\\Service\\Game\\Glenmore\\TileGLMService::canBuyTile<\/a>"],[100,12,"<a href=\"TileGLMService.php.html#274\">App\\Service\\Game\\Glenmore\\TileGLMService::canBuyLochOich<\/a>"],[100,4,"<a href=\"TileGLMService.php.html#326\">App\\Service\\Game\\Glenmore\\TileGLMService::giveBuyBonus<\/a>"],[100,4,"<a href=\"TileGLMService.php.html#373\">App\\Service\\Game\\Glenmore\\TileGLMService::getMovementPoints<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#393\">App\\Service\\Game\\Glenmore\\TileGLMService::getPlayerProductionResources<\/a>"],[100,5,"<a href=\"TileGLMService.php.html#425\">App\\Service\\Game\\Glenmore\\TileGLMService::getProductionResourcesCountByColor<\/a>"],[100,4,"<a href=\"TileGLMService.php.html#447\">App\\Service\\Game\\Glenmore\\TileGLMService::canBuyTileWithSelectedResources<\/a>"],[84.28571428571429,19,"<a href=\"TileGLMService.php.html#477\">App\\Service\\Game\\Glenmore\\TileGLMService::activateBonus<\/a>"],[0,2,"<a href=\"TileGLMService.php.html#579\">App\\Service\\Game\\Glenmore\\TileGLMService::selectResourceForIonaAbbey<\/a>"],[0,7,"<a href=\"TileGLMService.php.html#603\">App\\Service\\Game\\Glenmore\\TileGLMService::validateTakingOfResourcesForIonaAbbey<\/a>"],[0,1,"<a href=\"TileGLMService.php.html#638\">App\\Service\\Game\\Glenmore\\TileGLMService::selectResourcesFromTileToBuy<\/a>"],[0,5,"<a href=\"TileGLMService.php.html#657\">App\\Service\\Game\\Glenmore\\TileGLMService::selectResourcesFromTileToSellResource<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#693\">App\\Service\\Game\\Glenmore\\TileGLMService::selectLeader<\/a>"],[0,1,"<a href=\"TileGLMService.php.html#717\">App\\Service\\Game\\Glenmore\\TileGLMService::selectResourcesFromTileToActivate<\/a>"],[16.9811320754717,12,"<a href=\"TileGLMService.php.html#737\">App\\Service\\Game\\Glenmore\\TileGLMService::buyTile<\/a>"],[95.65217391304348,5,"<a href=\"TileGLMService.php.html#811\">App\\Service\\Game\\Glenmore\\TileGLMService::placeNewTile<\/a>"],[0,1,"<a href=\"TileGLMService.php.html#856\">App\\Service\\Game\\Glenmore\\TileGLMService::chooseTileToActivate<\/a>"],[0,4,"<a href=\"TileGLMService.php.html#872\">App\\Service\\Game\\Glenmore\\TileGLMService::moveVillager<\/a>"],[85.71428571428571,4,"<a href=\"TileGLMService.php.html#904\">App\\Service\\Game\\Glenmore\\TileGLMService::removeVillager<\/a>"],[100,6,"<a href=\"TileGLMService.php.html#933\">App\\Service\\Game\\Glenmore\\TileGLMService::verifyAllPositionOnPersonalBoard<\/a>"],[82.6086956521739,6,"<a href=\"TileGLMService.php.html#962\">App\\Service\\Game\\Glenmore\\TileGLMService::assignTileToPlayer<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#1002\">App\\Service\\Game\\Glenmore\\TileGLMService::clearTileSelection<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#1016\">App\\Service\\Game\\Glenmore\\TileGLMService::clearTileActivationSelection<\/a>"],[80.55555555555556,4,"<a href=\"TileGLMService.php.html#1033\">App\\Service\\Game\\Glenmore\\TileGLMService::setPlaceTileAlreadySelected<\/a>"],[88.88888888888889,3,"<a href=\"TileGLMService.php.html#1092\">App\\Service\\Game\\Glenmore\\TileGLMService::retrieveVillagerFromTile<\/a>"],[100,6,"<a href=\"TileGLMService.php.html#1114\">App\\Service\\Game\\Glenmore\\TileGLMService::hasPlayerEnoughResourcesToActivate<\/a>"],[0,4,"<a href=\"TileGLMService.php.html#1142\">App\\Service\\Game\\Glenmore\\TileGLMService::buyTavern<\/a>"],[100,5,"<a href=\"TileGLMService.php.html#1165\">App\\Service\\Game\\Glenmore\\TileGLMService::hasEnoughPlaceToActivate<\/a>"],[66.66666666666666,8,"<a href=\"TileGLMService.php.html#1197\">App\\Service\\Game\\Glenmore\\TileGLMService::verifyRoadAndRiverConstraints<\/a>"],[100,2,"<a href=\"TileGLMService.php.html#1219\">App\\Service\\Game\\Glenmore\\TileGLMService::doesTileContainsVillager<\/a>"],[100,2,"<a href=\"TileGLMService.php.html#1231\">App\\Service\\Game\\Glenmore\\TileGLMService::getVillagerCount<\/a>"],[100,2,"<a href=\"TileGLMService.php.html#1249\">App\\Service\\Game\\Glenmore\\TileGLMService::isVillagerInAdjacentTiles<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#1261\">App\\Service\\Game\\Glenmore\\TileGLMService::getActivePlayer<\/a>"],[100,3,"<a href=\"TileGLMService.php.html#1273\">App\\Service\\Game\\Glenmore\\TileGLMService::getBoardTilesAtPosition<\/a>"],[100,4,"<a href=\"TileGLMService.php.html#1290\">App\\Service\\Game\\Glenmore\\TileGLMService::getPawnsAtPosition<\/a>"],[100,3,"<a href=\"TileGLMService.php.html#1314\">App\\Service\\Game\\Glenmore\\TileGLMService::getTileInPosition<\/a>"],[83.33333333333334,11,"<a href=\"TileGLMService.php.html#1335\">App\\Service\\Game\\Glenmore\\TileGLMService::addSelectedResourcesFromTileWithCost<\/a>"],[100,2,"<a href=\"TileGLMService.php.html#1391\">App\\Service\\Game\\Glenmore\\TileGLMService::clearResourceSelection<\/a>"],[92.3076923076923,4,"<a href=\"TileGLMService.php.html#1407\">App\\Service\\Game\\Glenmore\\TileGLMService::removeTilesOfBrokenChain<\/a>"],[94.73684210526315,9,"<a href=\"TileGLMService.php.html#1434\">App\\Service\\Game\\Glenmore\\TileGLMService::givePlayerActivationBonus<\/a>"],[100,8,"<a href=\"TileGLMService.php.html#1469\">App\\Service\\Game\\Glenmore\\TileGLMService::giveAllMovementPoints<\/a>"],[0,4,"<a href=\"TileGLMService.php.html#1514\">App\\Service\\Game\\Glenmore\\TileGLMService::placeVillagerOntoTile<\/a>"],[100,4,"<a href=\"TileGLMService.php.html#1546\">App\\Service\\Game\\Glenmore\\TileGLMService::lowerMovementPoints<\/a>"],[0,1,"<a href=\"TileGLMService.php.html#1569\">App\\Service\\Game\\Glenmore\\TileGLMService::getTargetedTile<\/a>"],[0,4,"<a href=\"TileGLMService.php.html#1626\">App\\Service\\Game\\Glenmore\\TileGLMService::canPickThisResource<\/a>"],[68.29268292682927,10,"<a href=\"TileGLMService.php.html#1645\">App\\Service\\Game\\Glenmore\\TileGLMService::manageAdjacentTiles<\/a>"],[0,2,"<a href=\"TileGLMService.php.html#1708\">App\\Service\\Game\\Glenmore\\TileGLMService::selectResourceForFair<\/a>"],[0,2,"<a href=\"TileGLMService.php.html#1730\">App\\Service\\Game\\Glenmore\\TileGLMService::selectResourceForGrocer<\/a>"],[0,2,"<a href=\"TileGLMService.php.html#1750\">App\\Service\\Game\\Glenmore\\TileGLMService::selectResourceForLochOich<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#1768\">App\\Service\\Game\\Glenmore\\TileGLMService::activateFair<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#1790\">App\\Service\\Game\\Glenmore\\TileGLMService::activateGrocer<\/a>"],[0,5,"<a href=\"TileGLMService.php.html#1804\">App\\Service\\Game\\Glenmore\\TileGLMService::buyLochOich<\/a>"],[100,4,"<a href=\"TileGLMService.php.html#1828\">App\\Service\\Game\\Glenmore\\TileGLMService::giveTileActivationBonusToPlayer<\/a>"],[100,4,"<a href=\"TileGLMService.php.html#1862\">App\\Service\\Game\\Glenmore\\TileGLMService::removeSelectedResourcesFromTile<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#1886\">App\\Service\\Game\\Glenmore\\TileGLMService::activateTile<\/a>"],[100,1,"<a href=\"TileGLMService.php.html#1899\">App\\Service\\Game\\Glenmore\\TileGLMService::giveScoreToPlayer<\/a>"],[0,2,"<a href=\"TileGLMService.php.html#1915\">App\\Service\\Game\\Glenmore\\TileGLMService::selectOneResourceOnPlayerTile<\/a>"],[51.85185185185185,5,"<a href=\"TileGLMService.php.html#1940\">App\\Service\\Game\\Glenmore\\TileGLMService::createSelectedResources<\/a>"],[60,8,"<a href=\"TileGLMService.php.html#1986\">App\\Service\\Game\\Glenmore\\TileGLMService::canPlaceTileDependingOnRiver<\/a>"],[60,8,"<a href=\"TileGLMService.php.html#2008\">App\\Service\\Game\\Glenmore\\TileGLMService::canPlaceTileDependingOnRoad<\/a>"],[100,6,"<a href=\"TileGLMService.php.html#2029\">App\\Service\\Game\\Glenmore\\TileGLMService::getNumberOfTypeResourcesPlayerCanAffordToActivate<\/a>"],[100,1,"<a href=\"WarehouseGLMService.php.html#21\">App\\Service\\Game\\Glenmore\\WarehouseGLMService::__construct<\/a>"],[92.85714285714286,6,"<a href=\"WarehouseGLMService.php.html#36\">App\\Service\\Game\\Glenmore\\WarehouseGLMService::sellResource<\/a>"],[67.3076923076923,18,"<a href=\"WarehouseGLMService.php.html#87\">App\\Service\\Game\\Glenmore\\WarehouseGLMService::buyResourceFromWarehouse<\/a>"],[100,3,"<a href=\"WarehouseGLMService.php.html#171\">App\\Service\\Game\\Glenmore\\WarehouseGLMService::getWarehouseLineOfResource<\/a>"],[100,2,"<a href=\"WarehouseGLMService.php.html#183\">App\\Service\\Game\\Glenmore\\WarehouseGLMService::manageWarehouseLine<\/a>"]], 'Method Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getComplexityData(data, label) {
+    var values = [];
+    $.each(data, function(key) {
+      var value = Math.round(data[key][0]*100) / 100;
+      values.push({
+        x: value,
+        y: data[key][1],
+        class: data[key][2],
+        size: 0.05,
+        shape: 'diamond'
+      });
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+});
+  </script>
+ </body>
+</html>

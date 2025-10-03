@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for /app/src/Controller/Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../../_css/bootstrap.min.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../../_css/nv.d3.min.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../../_css/style.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../../_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="../../index.html">/app/src</a></li>
+         <li class="breadcrumb-item"><a href="../index.html">Controller</a></li>
+         <li class="breadcrumb-item"><a href="index.html">Game</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="GameNavigationMenuController.php.html#16">App\Controller\Game\GameNavigationMenuController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="P4Controller.php.html#30">App\Controller\Game\P4Controller</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#26">App\Controller\Game\SixQPController</a></td><td class="text-right">42%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#32">App\Controller\Game\GlenmoreController</a></td><td class="text-right">46%</td></tr>
+       <tr><td><a href="AzulPersonalBoardController.php.html#11">App\Controller\Game\AzulPersonalBoardController</a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="AzulController.php.html#31">App\Controller\Game\AzulController</a></td><td class="text-right">56%</td></tr>
+       <tr><td><a href="SplendorController.php.html#27">App\Controller\Game\SplendorController</a></td><td class="text-right">65%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#35">App\Controller\Game\MyrmesController</a></td><td class="text-right">66%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="MyrmesController.php.html#35">App\Controller\Game\MyrmesController</a></td><td class="text-right">5676</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#32">App\Controller\Game\GlenmoreController</a></td><td class="text-right">4613</td></tr>
+       <tr><td><a href="SixQPController.php.html#26">App\Controller\Game\SixQPController</a></td><td class="text-right">420</td></tr>
+       <tr><td><a href="SplendorController.php.html#27">App\Controller\Game\SplendorController</a></td><td class="text-right">388</td></tr>
+       <tr><td><a href="P4Controller.php.html#30">App\Controller\Game\P4Controller</a></td><td class="text-right">240</td></tr>
+       <tr><td><a href="AzulController.php.html#31">App\Controller\Game\AzulController</a></td><td class="text-right">41</td></tr>
+       <tr><td><a href="AzulPersonalBoardController.php.html#11">App\Controller\Game\AzulPersonalBoardController</a></td><td class="text-right">10</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="AzulController.php.html#195"><abbr title="App\Controller\Game\AzulController::publishUpdate">publishUpdate</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GameNavigationMenuController.php.html#18"><abbr title="App\Controller\Game\GameNavigationMenuController::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GameNavigationMenuController.php.html#24"><abbr title="App\Controller\Game\GameNavigationMenuController::excludeAPlayer">excludeAPlayer</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GameNavigationMenuController.php.html#45"><abbr title="App\Controller\Game\GameNavigationMenuController::includeAPlayer">includeAPlayer</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#361"><abbr title="App\Controller\Game\GlenmoreController::putTileOnPersonalBoard">putTileOnPersonalBoard</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#480"><abbr title="App\Controller\Game\GlenmoreController::selectResource">selectResource</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#619"><abbr title="App\Controller\Game\GlenmoreController::selectNewResourceAcquisition">selectNewResourceAcquisition</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#771"><abbr title="App\Controller\Game\GlenmoreController::activateTile">activateTile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#849"><abbr title="App\Controller\Game\GlenmoreController::validateActivationTile">validateActivationTile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#910"><abbr title="App\Controller\Game\GlenmoreController::endTileActivation">endTileActivation</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#940"><abbr title="App\Controller\Game\GlenmoreController::moveVillager">moveVillager</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1004"><abbr title="App\Controller\Game\GlenmoreController::validateNewResourcesAcquisition">validateNewResourcesAcquisition</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1057"><abbr title="App\Controller\Game\GlenmoreController::cancelNewResourcesAcquisition">cancelNewResourcesAcquisition</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1410"><abbr title="App\Controller\Game\GlenmoreController::publishCreateResource">publishCreateResource</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1445"><abbr title="App\Controller\Game\GlenmoreController::publishSelectResource">publishSelectResource</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1666"><abbr title="App\Controller\Game\GlenmoreController::publishMoveVillagerOnPersonalBoard">publishMoveVillagerOnPersonalBoard</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1702"><abbr title="App\Controller\Game\GlenmoreController::publishEndOfGame">publishEndOfGame</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#323"><abbr title="App\Controller\Game\MyrmesController::displayObjectiveSelection">displayObjectiveSelection</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#718"><abbr title="App\Controller\Game\MyrmesController::selectResourceLvlTwoAnthill">selectResourceLvlTwoAnthill</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#802"><abbr title="App\Controller\Game\MyrmesController::placeWorkerOnColonyLevelTrack2">placeWorkerOnColonyLevelTrack2</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#968"><abbr title="App\Controller\Game\MyrmesController::isPreyOnTile">isPreyOnTile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1310"><abbr title="App\Controller\Game\MyrmesController::placePheromone">placePheromone</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1410"><abbr title="App\Controller\Game\MyrmesController::selectQuarryResource">selectQuarryResource</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1860"><abbr title="App\Controller\Game\MyrmesController::displayMainBoardTilePositionPossibilities">displayMainBoardTilePositionPossibilities</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1928"><abbr title="App\Controller\Game\MyrmesController::sacrificeLarvae">sacrificeLarvae</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1964"><abbr title="App\Controller\Game\MyrmesController::displayStoneDirtGoal">displayStoneDirtGoal</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2008"><abbr title="App\Controller\Game\MyrmesController::displayPheromoneGoal">displayPheromoneGoal</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2058"><abbr title="App\Controller\Game\MyrmesController::displaySpecialTileGoal">displaySpecialTileGoal</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2106"><abbr title="App\Controller\Game\MyrmesController::validateGoal">validateGoal</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2147"><abbr title="App\Controller\Game\MyrmesController::validateStoneOrDirtGoal">validateStoneOrDirtGoal</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2200"><abbr title="App\Controller\Game\MyrmesController::validatePheromoneGoal">validatePheromoneGoal</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2267"><abbr title="App\Controller\Game\MyrmesController::validateSpecialTileGoal">validateSpecialTileGoal</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="P4Controller.php.html#43"><abbr title="App\Controller\Game\P4Controller::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="P4Controller.php.html#62"><abbr title="App\Controller\Game\P4Controller::showGame">showGame</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="P4Controller.php.html#78"><abbr title="App\Controller\Game\P4Controller::addToken">addToken</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="P4Controller.php.html#123"><abbr title="App\Controller\Game\P4Controller::getGrid">getGrid</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="P4Controller.php.html#136"><abbr title="App\Controller\Game\P4Controller::restartGame">restartGame</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#242"><abbr title="App\Controller\Game\SixQPController::managePlacementOfCards">managePlacementOfCards</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#251"><abbr title="App\Controller\Game\SixQPController::manageEndOfRoundSystemActions">manageEndOfRoundSystemActions</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#284"><abbr title="App\Controller\Game\SixQPController::placeCardAutomatically">placeCardAutomatically</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#311"><abbr title="App\Controller\Game\SixQPController::publishEndOfGame">publishEndOfGame</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#327"><abbr title="App\Controller\Game\SixQPController::publishNotificationForPlayer">publishNotificationForPlayer</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#338"><abbr title="App\Controller\Game\SixQPController::publishAnimRowClear">publishAnimRowClear</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#346"><abbr title="App\Controller\Game\SixQPController::publishAnimAllRowClear">publishAnimAllRowClear</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#354"><abbr title="App\Controller\Game\SixQPController::publishNewScoreForPlayer">publishNewScoreForPlayer</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#413"><abbr title="App\Controller\Game\SixQPController::publishMainBoard">publishMainBoard</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#440"><abbr title="App\Controller\Game\SixQPController::publishAnimChosenCard">publishAnimChosenCard</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SplendorController.php.html#294"><abbr title="App\Controller\Game\SplendorController::reserveCardOnDraw">reserveCardOnDraw</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SplendorController.php.html#324"><abbr title="App\Controller\Game\SplendorController::cancelTokensSelection">cancelTokensSelection</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SplendorController.php.html#579"><abbr title="App\Controller\Game\SplendorController::publishNobleTiles">publishNobleTiles</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SplendorController.php.html#665"><abbr title="App\Controller\Game\SplendorController::publishEndOfGame">publishEndOfGame</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SplendorController.php.html#710"><abbr title="App\Controller\Game\SplendorController::publishAnimNoble">publishAnimNoble</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SplendorController.php.html#725"><abbr title="App\Controller\Game\SplendorController::publishAnimReturnedTokens">publishAnimReturnedTokens</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SplendorController.php.html#771"><abbr title="App\Controller\Game\SplendorController::publishAnimCardOnDraw">publishAnimCardOnDraw</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SplendorController.php.html#818"><abbr title="App\Controller\Game\SplendorController::notifyPlayersNobleTileAcquired">notifyPlayersNobleTileAcquired</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="SixQPController.php.html#166"><abbr title="App\Controller\Game\SixQPController::placeCardOnRow">placeCardOnRow</abbr></a></td><td class="text-right">24%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1089"><abbr title="App\Controller\Game\GlenmoreController::validateResourcesSelection">validateResourcesSelection</abbr></a></td><td class="text-right">29%</td></tr>
+       <tr><td><a href="SplendorController.php.html#186"><abbr title="App\Controller\Game\SplendorController::buyCard">buyCard</abbr></a></td><td class="text-right">34%</td></tr>
+       <tr><td><a href="SplendorController.php.html#266"><abbr title="App\Controller\Game\SplendorController::reserveCardOnRows">reserveCardOnRows</abbr></a></td><td class="text-right">37%</td></tr>
+       <tr><td><a href="AzulController.php.html#143"><abbr title="App\Controller\Game\AzulController::moveTilesToPatternLine">moveTilesToPatternLine</abbr></a></td><td class="text-right">44%</td></tr>
+       <tr><td><a href="AzulController.php.html#95"><abbr title="App\Controller\Game\AzulController::getBag">getBag</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="AzulController.php.html#107"><abbr title="App\Controller\Game\AzulController::getCenter">getCenter</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="AzulController.php.html#119"><abbr title="App\Controller\Game\AzulController::getBox">getBox</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="AzulController.php.html#131"><abbr title="App\Controller\Game\AzulController::getTileLayings">getTileLayings</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="AzulPersonalBoardController.php.html#13"><abbr title="App\Controller\Game\AzulPersonalBoardController::getWall">getWall</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="AzulPersonalBoardController.php.html#25"><abbr title="App\Controller\Game\AzulPersonalBoardController::getPatternLine">getPatternLine</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="AzulPersonalBoardController.php.html#37"><abbr title="App\Controller\Game\AzulPersonalBoardController::getFloorLine">getFloorLine</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#112"><abbr title="App\Controller\Game\GlenmoreController::displayPropertyCards">displayPropertyCards</abbr></a></td><td class="text-right">55%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#732"><abbr title="App\Controller\Game\MyrmesController::placeWorkerOnColonyLevelTrack">placeWorkerOnColonyLevelTrack</abbr></a></td><td class="text-right">56%</td></tr>
+       <tr><td><a href="SplendorController.php.html#873"><abbr title="App\Controller\Game\SplendorController::reserveCard">reserveCard</abbr></a></td><td class="text-right">56%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1027"><abbr title="App\Controller\Game\MyrmesController::isValidTileToMoveAnt">isValidTileToMoveAnt</abbr></a></td><td class="text-right">58%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2385"><abbr title="App\Controller\Game\MyrmesController::managePlayerEndOfRoundWorkerPhase">managePlayerEndOfRoundWorkerPhase</abbr></a></td><td class="text-right">64%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#132"><abbr title="App\Controller\Game\GlenmoreController::selectMoneyWarehouseProductionOnMainBoard">selectMoneyWarehouseProductionOnMainBoard</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#155"><abbr title="App\Controller\Game\GlenmoreController::selectResourceWarehouseProductionOnMainBoard">selectResourceWarehouseProductionOnMainBoard</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="SixQPController.php.html#55"><abbr title="App\Controller\Game\SixQPController::showGame">showGame</abbr></a></td><td class="text-right">69%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#532"><abbr title="App\Controller\Game\MyrmesController::confirmNursesPlacement">confirmNursesPlacement</abbr></a></td><td class="text-right">71%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1276"><abbr title="App\Controller\Game\MyrmesController::confirmActionWorkerPhase">confirmActionWorkerPhase</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1280"><abbr title="App\Controller\Game\GlenmoreController::displayPlayerPersonalBoard">displayPlayerPersonalBoard</abbr></a></td><td class="text-right">73%</td></tr>
+       <tr><td><a href="SixQPController.php.html#105"><abbr title="App\Controller\Game\SixQPController::selectCard">selectCard</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="SplendorController.php.html#135"><abbr title="App\Controller\Game\SplendorController::selectCardFromDraw">selectCardFromDraw</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1513"><abbr title="App\Controller\Game\MyrmesController::activateAnthillHolePlacementWorkshop">activateAnthillHolePlacementWorkshop</abbr></a></td><td class="text-right">76%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1307"><abbr title="App\Controller\Game\GlenmoreController::showMainBoard">showMainBoard</abbr></a></td><td class="text-right">77%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1458"><abbr title="App\Controller\Game\MyrmesController::endHarvestPhase">endHarvestPhase</abbr></a></td><td class="text-right">77%</td></tr>
+       <tr><td><a href="SplendorController.php.html#108"><abbr title="App\Controller\Game\SplendorController::selectCardFromBoard">selectCardFromBoard</abbr></a></td><td class="text-right">78%</td></tr>
+       <tr><td><a href="SplendorController.php.html#159"><abbr title="App\Controller\Game\SplendorController::selectCardFromPersonalBoard">selectCardFromPersonalBoard</abbr></a></td><td class="text-right">78%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#628"><abbr title="App\Controller\Game\MyrmesController::selectAntHillHoleToSendWorker">selectAntHillHoleToSendWorker</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="SplendorController.php.html#351"><abbr title="App\Controller\Game\SplendorController::takeToken">takeToken</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1717"><abbr title="App\Controller\Game\MyrmesController::confirmWorkshopActions">confirmWorkshopActions</abbr></a></td><td class="text-right">81%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1242"><abbr title="App\Controller\Game\GlenmoreController::endPlayerRound">endPlayerRound</abbr></a></td><td class="text-right">82%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#673"><abbr title="App\Controller\Game\MyrmesController::displayMainBoardDuringWorkerPhase">displayMainBoardDuringWorkerPhase</abbr></a></td><td class="text-right">82%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1365"><abbr title="App\Controller\Game\MyrmesController::harvestResource">harvestResource</abbr></a></td><td class="text-right">82%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#444"><abbr title="App\Controller\Game\GlenmoreController::selectTileOnPersonalBoard">selectTileOnPersonalBoard</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#581"><abbr title="App\Controller\Game\GlenmoreController::selectLeader">selectLeader</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1207"><abbr title="App\Controller\Game\GlenmoreController::cancelResourcesSelection">cancelResourcesSelection</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1332"><abbr title="App\Controller\Game\GlenmoreController::cancelBuyingTile">cancelBuyingTile</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1666"><abbr title="App\Controller\Game\MyrmesController::createNurse">createNurse</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1367"><abbr title="App\Controller\Game\GlenmoreController::cancelActivatingTile">cancelActivatingTile</abbr></a></td><td class="text-right">86%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#875"><abbr title="App\Controller\Game\MyrmesController::placeWorkerOnAntHillHole">placeWorkerOnAntHillHole</abbr></a></td><td class="text-right">86%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1612"><abbr title="App\Controller\Game\MyrmesController::increaseAnthillLevel">increaseAnthillLevel</abbr></a></td><td class="text-right">86%</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1550"><abbr title="App\Controller\Game\MyrmesController::placeAnthillHoleWorkshop">placeAnthillHoleWorkshop</abbr></a></td><td class="text-right">88%</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#243"><abbr title="App\Controller\Game\GlenmoreController::activateSellingResourceWarehouseProductionOnMainBoard">activateSellingResourceWarehouseProductionOnMainBoard</abbr></a></td><td class="text-right">89%</td></tr>
+       <tr><td><a href="SplendorController.php.html#40"><abbr title="App\Controller\Game\SplendorController::showGame">showGame</abbr></a></td><td class="text-right">89%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="GlenmoreController.php.html#480"><abbr title="App\Controller\Game\GlenmoreController::selectResource">selectResource</abbr></a></td><td class="text-right">110</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2200"><abbr title="App\Controller\Game\MyrmesController::validatePheromoneGoal">validatePheromoneGoal</abbr></a></td><td class="text-right">90</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#361"><abbr title="App\Controller\Game\GlenmoreController::putTileOnPersonalBoard">putTileOnPersonalBoard</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#619"><abbr title="App\Controller\Game\GlenmoreController::selectNewResourceAcquisition">selectNewResourceAcquisition</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#771"><abbr title="App\Controller\Game\GlenmoreController::activateTile">activateTile</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="MyrmesController.php.html#802"><abbr title="App\Controller\Game\MyrmesController::placeWorkerOnColonyLevelTrack2">placeWorkerOnColonyLevelTrack2</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1310"><abbr title="App\Controller\Game\MyrmesController::placePheromone">placePheromone</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1410"><abbr title="App\Controller\Game\MyrmesController::selectQuarryResource">selectQuarryResource</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1860"><abbr title="App\Controller\Game\MyrmesController::displayMainBoardTilePositionPossibilities">displayMainBoardTilePositionPossibilities</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2106"><abbr title="App\Controller\Game\MyrmesController::validateGoal">validateGoal</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2267"><abbr title="App\Controller\Game\MyrmesController::validateSpecialTileGoal">validateSpecialTileGoal</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1004"><abbr title="App\Controller\Game\GlenmoreController::validateNewResourcesAcquisition">validateNewResourcesAcquisition</abbr></a></td><td class="text-right">56</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1964"><abbr title="App\Controller\Game\MyrmesController::displayStoneDirtGoal">displayStoneDirtGoal</abbr></a></td><td class="text-right">56</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2147"><abbr title="App\Controller\Game\MyrmesController::validateStoneOrDirtGoal">validateStoneOrDirtGoal</abbr></a></td><td class="text-right">56</td></tr>
+       <tr><td><a href="SplendorController.php.html#294"><abbr title="App\Controller\Game\SplendorController::reserveCardOnDraw">reserveCardOnDraw</abbr></a></td><td class="text-right">56</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1089"><abbr title="App\Controller\Game\GlenmoreController::validateResourcesSelection">validateResourcesSelection</abbr></a></td><td class="text-right">53</td></tr>
+       <tr><td><a href="SplendorController.php.html#186"><abbr title="App\Controller\Game\SplendorController::buyCard">buyCard</abbr></a></td><td class="text-right">45</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#940"><abbr title="App\Controller\Game\GlenmoreController::moveVillager">moveVillager</abbr></a></td><td class="text-right">42</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2008"><abbr title="App\Controller\Game\MyrmesController::displayPheromoneGoal">displayPheromoneGoal</abbr></a></td><td class="text-right">42</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2058"><abbr title="App\Controller\Game\MyrmesController::displaySpecialTileGoal">displaySpecialTileGoal</abbr></a></td><td class="text-right">42</td></tr>
+       <tr><td><a href="P4Controller.php.html#78"><abbr title="App\Controller\Game\P4Controller::addToken">addToken</abbr></a></td><td class="text-right">42</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#849"><abbr title="App\Controller\Game\GlenmoreController::validateActivationTile">validateActivationTile</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1928"><abbr title="App\Controller\Game\MyrmesController::sacrificeLarvae">sacrificeLarvae</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="SixQPController.php.html#251"><abbr title="App\Controller\Game\SixQPController::manageEndOfRoundSystemActions">manageEndOfRoundSystemActions</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="SixQPController.php.html#166"><abbr title="App\Controller\Game\SixQPController::placeCardOnRow">placeCardOnRow</abbr></a></td><td class="text-right">28</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#910"><abbr title="App\Controller\Game\GlenmoreController::endTileActivation">endTileActivation</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1057"><abbr title="App\Controller\Game\GlenmoreController::cancelNewResourcesAcquisition">cancelNewResourcesAcquisition</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="MyrmesController.php.html#968"><abbr title="App\Controller\Game\MyrmesController::isPreyOnTile">isPreyOnTile</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="SixQPController.php.html#284"><abbr title="App\Controller\Game\SixQPController::placeCardAutomatically">placeCardAutomatically</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="SplendorController.php.html#324"><abbr title="App\Controller\Game\SplendorController::cancelTokensSelection">cancelTokensSelection</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1717"><abbr title="App\Controller\Game\MyrmesController::confirmWorkshopActions">confirmWorkshopActions</abbr></a></td><td class="text-right">16</td></tr>
+       <tr><td><a href="SplendorController.php.html#266"><abbr title="App\Controller\Game\SplendorController::reserveCardOnRows">reserveCardOnRows</abbr></a></td><td class="text-right">14</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1458"><abbr title="App\Controller\Game\MyrmesController::endHarvestPhase">endHarvestPhase</abbr></a></td><td class="text-right">13</td></tr>
+       <tr><td><a href="MyrmesController.php.html#732"><abbr title="App\Controller\Game\MyrmesController::placeWorkerOnColonyLevelTrack">placeWorkerOnColonyLevelTrack</abbr></a></td><td class="text-right">13</td></tr>
+       <tr><td><a href="AzulController.php.html#143"><abbr title="App\Controller\Game\AzulController::moveTilesToPatternLine">moveTilesToPatternLine</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="MyrmesController.php.html#718"><abbr title="App\Controller\Game\MyrmesController::selectResourceLvlTwoAnthill">selectResourceLvlTwoAnthill</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="P4Controller.php.html#62"><abbr title="App\Controller\Game\P4Controller::showGame">showGame</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="P4Controller.php.html#136"><abbr title="App\Controller\Game\P4Controller::restartGame">restartGame</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="SplendorController.php.html#818"><abbr title="App\Controller\Game\SplendorController::notifyPlayersNobleTileAcquired">notifyPlayersNobleTileAcquired</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="SplendorController.php.html#351"><abbr title="App\Controller\Game\SplendorController::takeToken">takeToken</abbr></a></td><td class="text-right">9</td></tr>
+       <tr><td><a href="MyrmesController.php.html#532"><abbr title="App\Controller\Game\MyrmesController::confirmNursesPlacement">confirmNursesPlacement</abbr></a></td><td class="text-right">9</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1276"><abbr title="App\Controller\Game\MyrmesController::confirmActionWorkerPhase">confirmActionWorkerPhase</abbr></a></td><td class="text-right">9</td></tr>
+       <tr><td><a href="MyrmesController.php.html#2385"><abbr title="App\Controller\Game\MyrmesController::managePlayerEndOfRoundWorkerPhase">managePlayerEndOfRoundWorkerPhase</abbr></a></td><td class="text-right">9</td></tr>
+       <tr><td><a href="SixQPController.php.html#105"><abbr title="App\Controller\Game\SixQPController::selectCard">selectCard</abbr></a></td><td class="text-right">9</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1365"><abbr title="App\Controller\Game\MyrmesController::harvestResource">harvestResource</abbr></a></td><td class="text-right">8</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1666"><abbr title="App\Controller\Game\MyrmesController::createNurse">createNurse</abbr></a></td><td class="text-right">8</td></tr>
+       <tr><td><a href="MyrmesController.php.html#875"><abbr title="App\Controller\Game\MyrmesController::placeWorkerOnAntHillHole">placeWorkerOnAntHillHole</abbr></a></td><td class="text-right">8</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1612"><abbr title="App\Controller\Game\MyrmesController::increaseAnthillLevel">increaseAnthillLevel</abbr></a></td><td class="text-right">8</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1550"><abbr title="App\Controller\Game\MyrmesController::placeAnthillHoleWorkshop">placeAnthillHoleWorkshop</abbr></a></td><td class="text-right">8</td></tr>
+       <tr><td><a href="SixQPController.php.html#55"><abbr title="App\Controller\Game\SixQPController::showGame">showGame</abbr></a></td><td class="text-right">7</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1027"><abbr title="App\Controller\Game\MyrmesController::isValidTileToMoveAnt">isValidTileToMoveAnt</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="MyrmesController.php.html#1513"><abbr title="App\Controller\Game\MyrmesController::activateAnthillHolePlacementWorkshop">activateAnthillHolePlacementWorkshop</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#581"><abbr title="App\Controller\Game\GlenmoreController::selectLeader">selectLeader</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#243"><abbr title="App\Controller\Game\GlenmoreController::activateSellingResourceWarehouseProductionOnMainBoard">activateSellingResourceWarehouseProductionOnMainBoard</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="MyrmesController.php.html#323"><abbr title="App\Controller\Game\MyrmesController::displayObjectiveSelection">displayObjectiveSelection</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="P4Controller.php.html#123"><abbr title="App\Controller\Game\P4Controller::getGrid">getGrid</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="SixQPController.php.html#413"><abbr title="App\Controller\Game\SixQPController::publishMainBoard">publishMainBoard</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="SplendorController.php.html#579"><abbr title="App\Controller\Game\SplendorController::publishNobleTiles">publishNobleTiles</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="SplendorController.php.html#873"><abbr title="App\Controller\Game\SplendorController::reserveCard">reserveCard</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="MyrmesController.php.html#628"><abbr title="App\Controller\Game\MyrmesController::selectAntHillHoleToSendWorker">selectAntHillHoleToSendWorker</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1242"><abbr title="App\Controller\Game\GlenmoreController::endPlayerRound">endPlayerRound</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="MyrmesController.php.html#673"><abbr title="App\Controller\Game\MyrmesController::displayMainBoardDuringWorkerPhase">displayMainBoardDuringWorkerPhase</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1280"><abbr title="App\Controller\Game\GlenmoreController::displayPlayerPersonalBoard">displayPlayerPersonalBoard</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1307"><abbr title="App\Controller\Game\GlenmoreController::showMainBoard">showMainBoard</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#444"><abbr title="App\Controller\Game\GlenmoreController::selectTileOnPersonalBoard">selectTileOnPersonalBoard</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1207"><abbr title="App\Controller\Game\GlenmoreController::cancelResourcesSelection">cancelResourcesSelection</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1332"><abbr title="App\Controller\Game\GlenmoreController::cancelBuyingTile">cancelBuyingTile</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#1367"><abbr title="App\Controller\Game\GlenmoreController::cancelActivatingTile">cancelActivatingTile</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="SplendorController.php.html#40"><abbr title="App\Controller\Game\SplendorController::showGame">showGame</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#112"><abbr title="App\Controller\Game\GlenmoreController::displayPropertyCards">displayPropertyCards</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#132"><abbr title="App\Controller\Game\GlenmoreController::selectMoneyWarehouseProductionOnMainBoard">selectMoneyWarehouseProductionOnMainBoard</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="GlenmoreController.php.html#155"><abbr title="App\Controller\Game\GlenmoreController::selectResourceWarehouseProductionOnMainBoard">selectResourceWarehouseProductionOnMainBoard</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="SplendorController.php.html#135"><abbr title="App\Controller\Game\SplendorController::selectCardFromDraw">selectCardFromDraw</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="SplendorController.php.html#108"><abbr title="App\Controller\Game\SplendorController::selectCardFromBoard">selectCardFromBoard</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="SplendorController.php.html#159"><abbr title="App\Controller\Game\SplendorController::selectCardFromPersonalBoard">selectCardFromPersonalBoard</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="AzulController.php.html#95"><abbr title="App\Controller\Game\AzulController::getBag">getBag</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="AzulController.php.html#107"><abbr title="App\Controller\Game\AzulController::getCenter">getCenter</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="AzulController.php.html#119"><abbr title="App\Controller\Game\AzulController::getBox">getBox</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="AzulController.php.html#131"><abbr title="App\Controller\Game\AzulController::getTileLayings">getTileLayings</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="AzulPersonalBoardController.php.html#13"><abbr title="App\Controller\Game\AzulPersonalBoardController::getWall">getWall</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="AzulPersonalBoardController.php.html#25"><abbr title="App\Controller\Game\AzulPersonalBoardController::getPatternLine">getPatternLine</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="AzulPersonalBoardController.php.html#37"><abbr title="App\Controller\Game\AzulPersonalBoardController::getFloorLine">getFloorLine</abbr></a></td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 9.2.31</a> using <a href="https://secure.php.net/" target="_top">PHP 8.3.4</a> and <a href="https://phpunit.de/">PHPUnit 9.6.17</a> at Fri May 23 11:38:50 UTC 2025.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="../../_js/jquery.min.js?v=9.2.31" type="text/javascript"></script>
+  <script src="../../_js/d3.min.js?v=9.2.31" type="text/javascript"></script>
+  <script src="../../_js/nv.d3.min.js?v=9.2.31" type="text/javascript"></script>
+  <script type="text/javascript">
+$(document).ready(function() {
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#classCoverageDistribution svg')
+      .datum(getCoverageDistributionData([2,0,0,0,0,2,2,2,0,0,0,1], "Class Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#methodCoverageDistribution svg')
+      .datum(getCoverageDistributionData([55,0,0,2,2,1,11,4,10,17,7,62], "Method Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getCoverageDistributionData(data, label) {
+    var labels = [
+      '0%',
+      '0-10%',
+      '10-20%',
+      '20-30%',
+      '30-40%',
+      '40-50%',
+      '50-60%',
+      '60-70%',
+      '70-80%',
+      '80-90%',
+      '90-100%',
+      '100%'
+    ];
+    var values = [];
+    $.each(labels, function(key) {
+      values.push({x: labels[key], y: data[key]});
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Cyclomatic Complexity');
+
+    d3.select('#classComplexity svg')
+      .datum(getComplexityData([[56.32183908045977,17,"<a href=\"AzulController.php.html#31\">App\\Controller\\Game\\AzulController<\/a>"],[50,6,"<a href=\"AzulPersonalBoardController.php.html#11\">App\\Controller\\Game\\AzulPersonalBoardController<\/a>"],[0,3,"<a href=\"GameNavigationMenuController.php.html#16\">App\\Controller\\Game\\GameNavigationMenuController<\/a>"],[46.21087314662273,169,"<a href=\"GlenmoreController.php.html#32\">App\\Controller\\Game\\GlenmoreController<\/a>"],[100,4,"<a href=\"MessageController.php.html#14\">App\\Controller\\Game\\MessageController<\/a>"],[66.03076923076922,368,"<a href=\"MyrmesController.php.html#35\">App\\Controller\\Game\\MyrmesController<\/a>"],[0,15,"<a href=\"P4Controller.php.html#30\">App\\Controller\\Game\\P4Controller<\/a>"],[42.066420664206646,44,"<a href=\"SixQPController.php.html#26\">App\\Controller\\Game\\SixQPController<\/a>"],[65.84440227703985,87,"<a href=\"SplendorController.php.html#27\">App\\Controller\\Game\\SplendorController<\/a>"]], 'Class Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Method Complexity');
+
+    d3.select('#methodComplexity svg')
+      .datum(getComplexityData([[100,1,"<a href=\"AzulController.php.html#48\">App\\Controller\\Game\\AzulController::__construct<\/a>"],[100,1,"<a href=\"AzulController.php.html#71\">App\\Controller\\Game\\AzulController::index<\/a>"],[50,2,"<a href=\"AzulController.php.html#95\">App\\Controller\\Game\\AzulController::getBag<\/a>"],[50,2,"<a href=\"AzulController.php.html#107\">App\\Controller\\Game\\AzulController::getCenter<\/a>"],[50,2,"<a href=\"AzulController.php.html#119\">App\\Controller\\Game\\AzulController::getBox<\/a>"],[50,2,"<a href=\"AzulController.php.html#131\">App\\Controller\\Game\\AzulController::getTileLayings<\/a>"],[44.44444444444444,6,"<a href=\"AzulController.php.html#143\">App\\Controller\\Game\\AzulController::moveTilesToPatternLine<\/a>"],[0,1,"<a href=\"AzulController.php.html#195\">App\\Controller\\Game\\AzulController::publishUpdate<\/a>"],[50,2,"<a href=\"AzulPersonalBoardController.php.html#13\">App\\Controller\\Game\\AzulPersonalBoardController::getWall<\/a>"],[50,2,"<a href=\"AzulPersonalBoardController.php.html#25\">App\\Controller\\Game\\AzulPersonalBoardController::getPatternLine<\/a>"],[50,2,"<a href=\"AzulPersonalBoardController.php.html#37\">App\\Controller\\Game\\AzulPersonalBoardController::getFloorLine<\/a>"],[0,1,"<a href=\"GameNavigationMenuController.php.html#18\">App\\Controller\\Game\\GameNavigationMenuController::__construct<\/a>"],[0,1,"<a href=\"GameNavigationMenuController.php.html#24\">App\\Controller\\Game\\GameNavigationMenuController::excludeAPlayer<\/a>"],[0,1,"<a href=\"GameNavigationMenuController.php.html#45\">App\\Controller\\Game\\GameNavigationMenuController::includeAPlayer<\/a>"],[100,1,"<a href=\"GlenmoreController.php.html#34\">App\\Controller\\Game\\GlenmoreController::__construct<\/a>"],[92.72727272727272,6,"<a href=\"GlenmoreController.php.html#48\">App\\Controller\\Game\\GlenmoreController::showGame<\/a>"],[55.55555555555556,3,"<a href=\"GlenmoreController.php.html#112\">App\\Controller\\Game\\GlenmoreController::displayPropertyCards<\/a>"],[66.66666666666666,3,"<a href=\"GlenmoreController.php.html#132\">App\\Controller\\Game\\GlenmoreController::selectMoneyWarehouseProductionOnMainBoard<\/a>"],[66.66666666666666,3,"<a href=\"GlenmoreController.php.html#155\">App\\Controller\\Game\\GlenmoreController::selectResourceWarehouseProductionOnMainBoard<\/a>"],[92,6,"<a href=\"GlenmoreController.php.html#178\">App\\Controller\\Game\\GlenmoreController::buyResourceWarehouseProductionOnMainBoard<\/a>"],[89.74358974358975,6,"<a href=\"GlenmoreController.php.html#243\">App\\Controller\\Game\\GlenmoreController::activateSellingResourceWarehouseProductionOnMainBoard<\/a>"],[91.66666666666666,7,"<a href=\"GlenmoreController.php.html#296\">App\\Controller\\Game\\GlenmoreController::selectTileOnMainBoard<\/a>"],[0,8,"<a href=\"GlenmoreController.php.html#361\">App\\Controller\\Game\\GlenmoreController::putTileOnPersonalBoard<\/a>"],[83.33333333333334,4,"<a href=\"GlenmoreController.php.html#444\">App\\Controller\\Game\\GlenmoreController::selectTileOnPersonalBoard<\/a>"],[0,10,"<a href=\"GlenmoreController.php.html#480\">App\\Controller\\Game\\GlenmoreController::selectResource<\/a>"],[83.33333333333334,6,"<a href=\"GlenmoreController.php.html#581\">App\\Controller\\Game\\GlenmoreController::selectLeader<\/a>"],[0,8,"<a href=\"GlenmoreController.php.html#619\">App\\Controller\\Game\\GlenmoreController::selectNewResourceAcquisition<\/a>"],[92.5925925925926,6,"<a href=\"GlenmoreController.php.html#700\">App\\Controller\\Game\\GlenmoreController::removeVillager<\/a>"],[0,8,"<a href=\"GlenmoreController.php.html#771\">App\\Controller\\Game\\GlenmoreController::activateTile<\/a>"],[0,5,"<a href=\"GlenmoreController.php.html#849\">App\\Controller\\Game\\GlenmoreController::validateActivationTile<\/a>"],[0,4,"<a href=\"GlenmoreController.php.html#910\">App\\Controller\\Game\\GlenmoreController::endTileActivation<\/a>"],[0,6,"<a href=\"GlenmoreController.php.html#940\">App\\Controller\\Game\\GlenmoreController::moveVillager<\/a>"],[0,7,"<a href=\"GlenmoreController.php.html#1004\">App\\Controller\\Game\\GlenmoreController::validateNewResourcesAcquisition<\/a>"],[0,4,"<a href=\"GlenmoreController.php.html#1057\">App\\Controller\\Game\\GlenmoreController::cancelNewResourcesAcquisition<\/a>"],[29.292929292929294,11,"<a href=\"GlenmoreController.php.html#1089\">App\\Controller\\Game\\GlenmoreController::validateResourcesSelection<\/a>"],[83.33333333333334,4,"<a href=\"GlenmoreController.php.html#1207\">App\\Controller\\Game\\GlenmoreController::cancelResourcesSelection<\/a>"],[82.14285714285714,5,"<a href=\"GlenmoreController.php.html#1242\">App\\Controller\\Game\\GlenmoreController::endPlayerRound<\/a>"],[73.33333333333333,4,"<a href=\"GlenmoreController.php.html#1280\">App\\Controller\\Game\\GlenmoreController::displayPlayerPersonalBoard<\/a>"],[77.77777777777779,4,"<a href=\"GlenmoreController.php.html#1307\">App\\Controller\\Game\\GlenmoreController::showMainBoard<\/a>"],[85.18518518518519,4,"<a href=\"GlenmoreController.php.html#1332\">App\\Controller\\Game\\GlenmoreController::cancelBuyingTile<\/a>"],[86.66666666666667,4,"<a href=\"GlenmoreController.php.html#1367\">App\\Controller\\Game\\GlenmoreController::cancelActivatingTile<\/a>"],[0,1,"<a href=\"GlenmoreController.php.html#1410\">App\\Controller\\Game\\GlenmoreController::publishCreateResource<\/a>"],[0,1,"<a href=\"GlenmoreController.php.html#1445\">App\\Controller\\Game\\GlenmoreController::publishSelectResource<\/a>"],[100,3,"<a href=\"GlenmoreController.php.html#1480\">App\\Controller\\Game\\GlenmoreController::publishMainBoardPreview<\/a>"],[100,2,"<a href=\"GlenmoreController.php.html#1512\">App\\Controller\\Game\\GlenmoreController::publishPersonalBoard<\/a>"],[100,3,"<a href=\"GlenmoreController.php.html#1540\">App\\Controller\\Game\\GlenmoreController::publishPersonalBoardSpectator<\/a>"],[100,3,"<a href=\"GlenmoreController.php.html#1573\">App\\Controller\\Game\\GlenmoreController::publishPlayerRoundManagement<\/a>"],[100,3,"<a href=\"GlenmoreController.php.html#1606\">App\\Controller\\Game\\GlenmoreController::publishMainBoard<\/a>"],[100,2,"<a href=\"GlenmoreController.php.html#1638\">App\\Controller\\Game\\GlenmoreController::publishRanking<\/a>"],[0,1,"<a href=\"GlenmoreController.php.html#1666\">App\\Controller\\Game\\GlenmoreController::publishMoveVillagerOnPersonalBoard<\/a>"],[100,1,"<a href=\"GlenmoreController.php.html#1679\">App\\Controller\\Game\\GlenmoreController::publishNotification<\/a>"],[0,1,"<a href=\"GlenmoreController.php.html#1702\">App\\Controller\\Game\\GlenmoreController::publishEndOfGame<\/a>"],[100,1,"<a href=\"GlenmoreController.php.html#1718\">App\\Controller\\Game\\GlenmoreController::typeResources<\/a>"],[100,1,"<a href=\"MessageController.php.html#19\">App\\Controller\\Game\\MessageController::__construct<\/a>"],[100,1,"<a href=\"MessageController.php.html#28\">App\\Controller\\Game\\MessageController::sendMessage<\/a>"],[100,1,"<a href=\"MessageController.php.html#36\">App\\Controller\\Game\\MessageController::receiveMessage<\/a>"],[100,1,"<a href=\"MessageController.php.html#45\">App\\Controller\\Game\\MessageController::publishMessage<\/a>"],[100,1,"<a href=\"MyrmesController.php.html#37\">App\\Controller\\Game\\MyrmesController::__construct<\/a>"],[91.46341463414635,15,"<a href=\"MyrmesController.php.html#53\">App\\Controller\\Game\\MyrmesController::showGame<\/a>"],[100,5,"<a href=\"MyrmesController.php.html#148\">App\\Controller\\Game\\MyrmesController::showPersonalBoard<\/a>"],[100,3,"<a href=\"MyrmesController.php.html#196\">App\\Controller\\Game\\MyrmesController::showPlayerPersonalBoard<\/a>"],[100,4,"<a href=\"MyrmesController.php.html#249\">App\\Controller\\Game\\MyrmesController::displayMainBoardBoxActions<\/a>"],[100,5,"<a href=\"MyrmesController.php.html#269\">App\\Controller\\Game\\MyrmesController::displayMainBoardBoxActionsWorkerPhase<\/a>"],[100,3,"<a href=\"MyrmesController.php.html#304\">App\\Controller\\Game\\MyrmesController::displayObjectives<\/a>"],[0,2,"<a href=\"MyrmesController.php.html#323\">App\\Controller\\Game\\MyrmesController::displayObjectiveSelection<\/a>"],[100,4,"<a href=\"MyrmesController.php.html#353\">App\\Controller\\Game\\MyrmesController::displayThrowResourceActions<\/a>"],[100,6,"<a href=\"MyrmesController.php.html#376\">App\\Controller\\Game\\MyrmesController::upBonus<\/a>"],[100,6,"<a href=\"MyrmesController.php.html#413\">App\\Controller\\Game\\MyrmesController::lowerBonus<\/a>"],[100,7,"<a href=\"MyrmesController.php.html#450\">App\\Controller\\Game\\MyrmesController::confirmBonus<\/a>"],[100,6,"<a href=\"MyrmesController.php.html#489\">App\\Controller\\Game\\MyrmesController::placeNurse<\/a>"],[71.11111111111111,8,"<a href=\"MyrmesController.php.html#532\">App\\Controller\\Game\\MyrmesController::confirmNursesPlacement<\/a>"],[100,5,"<a href=\"MyrmesController.php.html#595\">App\\Controller\\Game\\MyrmesController::cancelNursesPlacement<\/a>"],[80.76923076923077,5,"<a href=\"MyrmesController.php.html#628\">App\\Controller\\Game\\MyrmesController::selectAntHillHoleToSendWorker<\/a>"],[82.14285714285714,5,"<a href=\"MyrmesController.php.html#673\">App\\Controller\\Game\\MyrmesController::displayMainBoardDuringWorkerPhase<\/a>"],[0,3,"<a href=\"MyrmesController.php.html#718\">App\\Controller\\Game\\MyrmesController::selectResourceLvlTwoAnthill<\/a>"],[56.25,8,"<a href=\"MyrmesController.php.html#732\">App\\Controller\\Game\\MyrmesController::placeWorkerOnColonyLevelTrack<\/a>"],[0,8,"<a href=\"MyrmesController.php.html#802\">App\\Controller\\Game\\MyrmesController::placeWorkerOnColonyLevelTrack2<\/a>"],[86.8421052631579,8,"<a href=\"MyrmesController.php.html#875\">App\\Controller\\Game\\MyrmesController::placeWorkerOnAntHillHole<\/a>"],[100,5,"<a href=\"MyrmesController.php.html#934\">App\\Controller\\Game\\MyrmesController::neededSoldiersToMove<\/a>"],[0,4,"<a href=\"MyrmesController.php.html#968\">App\\Controller\\Game\\MyrmesController::isPreyOnTile<\/a>"],[100,5,"<a href=\"MyrmesController.php.html#997\">App\\Controller\\Game\\MyrmesController::neededMovementPoints<\/a>"],[58.333333333333336,5,"<a href=\"MyrmesController.php.html#1027\">App\\Controller\\Game\\MyrmesController::isValidTileToMoveAnt<\/a>"],[100,6,"<a href=\"MyrmesController.php.html#1054\">App\\Controller\\Game\\MyrmesController::canCleanPheromone<\/a>"],[100,6,"<a href=\"MyrmesController.php.html#1089\">App\\Controller\\Game\\MyrmesController::canPlacePheromone<\/a>"],[100,9,"<a href=\"MyrmesController.php.html#1124\">App\\Controller\\Game\\MyrmesController::cleanPheromone<\/a>"],[100,6,"<a href=\"MyrmesController.php.html#1183\">App\\Controller\\Game\\MyrmesController::getPheromoneTilesCoords<\/a>"],[100,2,"<a href=\"MyrmesController.php.html#1218\">App\\Controller\\Game\\MyrmesController::getTileIdFromCoords<\/a>"],[100,8,"<a href=\"MyrmesController.php.html#1236\">App\\Controller\\Game\\MyrmesController::moveAnt<\/a>"],[72.22222222222221,8,"<a href=\"MyrmesController.php.html#1276\">App\\Controller\\Game\\MyrmesController::confirmActionWorkerPhase<\/a>"],[0,8,"<a href=\"MyrmesController.php.html#1310\">App\\Controller\\Game\\MyrmesController::placePheromone<\/a>"],[82.14285714285714,8,"<a href=\"MyrmesController.php.html#1365\">App\\Controller\\Game\\MyrmesController::harvestResource<\/a>"],[0,8,"<a href=\"MyrmesController.php.html#1410\">App\\Controller\\Game\\MyrmesController::selectQuarryResource<\/a>"],[77.77777777777779,12,"<a href=\"MyrmesController.php.html#1458\">App\\Controller\\Game\\MyrmesController::endHarvestPhase<\/a>"],[76.19047619047619,6,"<a href=\"MyrmesController.php.html#1513\">App\\Controller\\Game\\MyrmesController::activateAnthillHolePlacementWorkshop<\/a>"],[88.37209302325581,8,"<a href=\"MyrmesController.php.html#1550\">App\\Controller\\Game\\MyrmesController::placeAnthillHoleWorkshop<\/a>"],[86.8421052631579,8,"<a href=\"MyrmesController.php.html#1612\">App\\Controller\\Game\\MyrmesController::increaseAnthillLevel<\/a>"],[85.71428571428571,8,"<a href=\"MyrmesController.php.html#1666\">App\\Controller\\Game\\MyrmesController::createNurse<\/a>"],[81.08108108108108,15,"<a href=\"MyrmesController.php.html#1717\">App\\Controller\\Game\\MyrmesController::confirmWorkshopActions<\/a>"],[100,10,"<a href=\"MyrmesController.php.html#1779\">App\\Controller\\Game\\MyrmesController::throwResourceFromWarehouse<\/a>"],[100,4,"<a href=\"MyrmesController.php.html#1836\">App\\Controller\\Game\\MyrmesController::displayPheromoneAndSpecialTileMenuToPlace<\/a>"],[0,8,"<a href=\"MyrmesController.php.html#1860\">App\\Controller\\Game\\MyrmesController::displayMainBoardTilePositionPossibilities<\/a>"],[0,5,"<a href=\"MyrmesController.php.html#1928\">App\\Controller\\Game\\MyrmesController::sacrificeLarvae<\/a>"],[0,7,"<a href=\"MyrmesController.php.html#1964\">App\\Controller\\Game\\MyrmesController::displayStoneDirtGoal<\/a>"],[0,6,"<a href=\"MyrmesController.php.html#2008\">App\\Controller\\Game\\MyrmesController::displayPheromoneGoal<\/a>"],[0,6,"<a href=\"MyrmesController.php.html#2058\">App\\Controller\\Game\\MyrmesController::displaySpecialTileGoal<\/a>"],[0,8,"<a href=\"MyrmesController.php.html#2106\">App\\Controller\\Game\\MyrmesController::validateGoal<\/a>"],[0,7,"<a href=\"MyrmesController.php.html#2147\">App\\Controller\\Game\\MyrmesController::validateStoneOrDirtGoal<\/a>"],[0,9,"<a href=\"MyrmesController.php.html#2200\">App\\Controller\\Game\\MyrmesController::validatePheromoneGoal<\/a>"],[0,8,"<a href=\"MyrmesController.php.html#2267\">App\\Controller\\Game\\MyrmesController::validateSpecialTileGoal<\/a>"],[100,1,"<a href=\"MyrmesController.php.html#2330\">App\\Controller\\Game\\MyrmesController::publishNotification<\/a>"],[94.44444444444444,2,"<a href=\"MyrmesController.php.html#2356\">App\\Controller\\Game\\MyrmesController::publishInitWorkerPhase<\/a>"],[64.51612903225806,7,"<a href=\"MyrmesController.php.html#2385\">App\\Controller\\Game\\MyrmesController::managePlayerEndOfRoundWorkerPhase<\/a>"],[100,6,"<a href=\"MyrmesController.php.html#2436\">App\\Controller\\Game\\MyrmesController::returnMainBoard<\/a>"],[100,2,"<a href=\"MyrmesController.php.html#2474\">App\\Controller\\Game\\MyrmesController::returnDisplayBoardActions<\/a>"],[100,2,"<a href=\"MyrmesController.php.html#2499\">App\\Controller\\Game\\MyrmesController::returnPersonalBoard<\/a>"],[100,2,"<a href=\"MyrmesController.php.html#2546\">App\\Controller\\Game\\MyrmesController::returnPreview<\/a>"],[100,1,"<a href=\"MyrmesController.php.html#2587\">App\\Controller\\Game\\MyrmesController::returnRanking<\/a>"],[100,1,"<a href=\"MyrmesController.php.html#2605\">App\\Controller\\Game\\MyrmesController::publishMainBoard<\/a>"],[100,1,"<a href=\"MyrmesController.php.html#2635\">App\\Controller\\Game\\MyrmesController::publishHighlightTile<\/a>"],[100,1,"<a href=\"MyrmesController.php.html#2652\">App\\Controller\\Game\\MyrmesController::publishPersonalBoard<\/a>"],[100,1,"<a href=\"MyrmesController.php.html#2670\">App\\Controller\\Game\\MyrmesController::publishPreview<\/a>"],[100,1,"<a href=\"MyrmesController.php.html#2688\">App\\Controller\\Game\\MyrmesController::publishRanking<\/a>"],[0,1,"<a href=\"P4Controller.php.html#43\">App\\Controller\\Game\\P4Controller::__construct<\/a>"],[0,3,"<a href=\"P4Controller.php.html#62\">App\\Controller\\Game\\P4Controller::showGame<\/a>"],[0,6,"<a href=\"P4Controller.php.html#78\">App\\Controller\\Game\\P4Controller::addToken<\/a>"],[0,2,"<a href=\"P4Controller.php.html#123\">App\\Controller\\Game\\P4Controller::getGrid<\/a>"],[0,3,"<a href=\"P4Controller.php.html#136\">App\\Controller\\Game\\P4Controller::restartGame<\/a>"],[100,1,"<a href=\"SixQPController.php.html#37\">App\\Controller\\Game\\SixQPController::__construct<\/a>"],[69.44444444444444,6,"<a href=\"SixQPController.php.html#55\">App\\Controller\\Game\\SixQPController::showGame<\/a>"],[75,8,"<a href=\"SixQPController.php.html#105\">App\\Controller\\Game\\SixQPController::selectCard<\/a>"],[24.528301886792452,7,"<a href=\"SixQPController.php.html#166\">App\\Controller\\Game\\SixQPController::placeCardOnRow<\/a>"],[0,1,"<a href=\"SixQPController.php.html#242\">App\\Controller\\Game\\SixQPController::managePlacementOfCards<\/a>"],[0,5,"<a href=\"SixQPController.php.html#251\">App\\Controller\\Game\\SixQPController::manageEndOfRoundSystemActions<\/a>"],[0,4,"<a href=\"SixQPController.php.html#284\">App\\Controller\\Game\\SixQPController::placeCardAutomatically<\/a>"],[0,1,"<a href=\"SixQPController.php.html#311\">App\\Controller\\Game\\SixQPController::publishEndOfGame<\/a>"],[0,1,"<a href=\"SixQPController.php.html#327\">App\\Controller\\Game\\SixQPController::publishNotificationForPlayer<\/a>"],[0,1,"<a href=\"SixQPController.php.html#338\">App\\Controller\\Game\\SixQPController::publishAnimRowClear<\/a>"],[0,1,"<a href=\"SixQPController.php.html#346\">App\\Controller\\Game\\SixQPController::publishAnimAllRowClear<\/a>"],[0,1,"<a href=\"SixQPController.php.html#354\">App\\Controller\\Game\\SixQPController::publishNewScoreForPlayer<\/a>"],[100,1,"<a href=\"SixQPController.php.html#365\">App\\Controller\\Game\\SixQPController::publishChosenCards<\/a>"],[100,3,"<a href=\"SixQPController.php.html#385\">App\\Controller\\Game\\SixQPController::publishPersonalBoard<\/a>"],[0,2,"<a href=\"SixQPController.php.html#413\">App\\Controller\\Game\\SixQPController::publishMainBoard<\/a>"],[0,1,"<a href=\"SixQPController.php.html#440\">App\\Controller\\Game\\SixQPController::publishAnimChosenCard<\/a>"],[100,1,"<a href=\"SplendorController.php.html#30\">App\\Controller\\Game\\SplendorController::__construct<\/a>"],[89.83050847457628,4,"<a href=\"SplendorController.php.html#40\">App\\Controller\\Game\\SplendorController::showGame<\/a>"],[78.94736842105263,3,"<a href=\"SplendorController.php.html#108\">App\\Controller\\Game\\SplendorController::selectCardFromBoard<\/a>"],[75,3,"<a href=\"SplendorController.php.html#135\">App\\Controller\\Game\\SplendorController::selectCardFromDraw<\/a>"],[78.94736842105263,3,"<a href=\"SplendorController.php.html#159\">App\\Controller\\Game\\SplendorController::selectCardFromPersonalBoard<\/a>"],[34.48275862068966,11,"<a href=\"SplendorController.php.html#186\">App\\Controller\\Game\\SplendorController::buyCard<\/a>"],[37.5,6,"<a href=\"SplendorController.php.html#266\">App\\Controller\\Game\\SplendorController::reserveCardOnRows<\/a>"],[0,7,"<a href=\"SplendorController.php.html#294\">App\\Controller\\Game\\SplendorController::reserveCardOnDraw<\/a>"],[0,4,"<a href=\"SplendorController.php.html#324\">App\\Controller\\Game\\SplendorController::cancelTokensSelection<\/a>"],[80.95238095238095,9,"<a href=\"SplendorController.php.html#351\">App\\Controller\\Game\\SplendorController::takeToken<\/a>"],[97.67441860465115,4,"<a href=\"SplendorController.php.html#418\">App\\Controller\\Game\\SplendorController::manageEndOfRound<\/a>"],[100,1,"<a href=\"SplendorController.php.html#478\">App\\Controller\\Game\\SplendorController::publishToken<\/a>"],[100,2,"<a href=\"SplendorController.php.html#505\">App\\Controller\\Game\\SplendorController::publishDevelopmentCards<\/a>"],[100,5,"<a href=\"SplendorController.php.html#536\">App\\Controller\\Game\\SplendorController::publishDevelopmentCardsWithSelectedOptions<\/a>"],[0,2,"<a href=\"SplendorController.php.html#579\">App\\Controller\\Game\\SplendorController::publishNobleTiles<\/a>"],[100,2,"<a href=\"SplendorController.php.html#602\">App\\Controller\\Game\\SplendorController::publishReservedCards<\/a>"],[100,2,"<a href=\"SplendorController.php.html#630\">App\\Controller\\Game\\SplendorController::publishRanking<\/a>"],[0,1,"<a href=\"SplendorController.php.html#665\">App\\Controller\\Game\\SplendorController::publishEndOfGame<\/a>"],[100,2,"<a href=\"SplendorController.php.html#689\">App\\Controller\\Game\\SplendorController::publishAnimTakenTokens<\/a>"],[0,1,"<a href=\"SplendorController.php.html#710\">App\\Controller\\Game\\SplendorController::publishAnimNoble<\/a>"],[0,1,"<a href=\"SplendorController.php.html#725\">App\\Controller\\Game\\SplendorController::publishAnimReturnedTokens<\/a>"],[100,2,"<a href=\"SplendorController.php.html#741\">App\\Controller\\Game\\SplendorController::publishAnimTakenCard<\/a>"],[0,1,"<a href=\"SplendorController.php.html#771\">App\\Controller\\Game\\SplendorController::publishAnimCardOnDraw<\/a>"],[100,1,"<a href=\"SplendorController.php.html#786\">App\\Controller\\Game\\SplendorController::publishAnimTakenJoker<\/a>"],[100,1,"<a href=\"SplendorController.php.html#794\">App\\Controller\\Game\\SplendorController::publishNotification<\/a>"],[0,3,"<a href=\"SplendorController.php.html#818\">App\\Controller\\Game\\SplendorController::notifyPlayersNobleTileAcquired<\/a>"],[100,1,"<a href=\"SplendorController.php.html#853\">App\\Controller\\Game\\SplendorController::notifyActionValidated<\/a>"],[56.52173913043478,4,"<a href=\"SplendorController.php.html#873\">App\\Controller\\Game\\SplendorController::reserveCard<\/a>"]], 'Method Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getComplexityData(data, label) {
+    var values = [];
+    $.each(data, function(key) {
+      var value = Math.round(data[key][0]*100) / 100;
+      values.push({
+        x: value,
+        y: data[key][1],
+        class: data[key][2],
+        size: 0.05,
+        shape: 'diamond'
+      });
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+});
+  </script>
+ </body>
+</html>

@@ -1,0 +1,280 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f4f4;
+}
+
+#players {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2%;
+    gap: 10px;
+}
+
+button {
+    background-color: black; /* Couleur de fond */
+    color: white; /* Couleur du texte */
+    font-family: 'Comic Sans MS', sans-serif; /* Police de caractères */
+    font-size: 0.9rem; /* Taille de la police */
+    padding: 5px 20px; /* Espacement interne */
+    width: 130px; /* Largeur */
+    height: 40px; /* Hauteur */
+    border: none; /* Pas de bordure */
+    border-radius: 10px; /* Coins arrondis */
+    cursor: pointer; /* Curseur de pointeur */
+    text-align: center; /* Alignement du texte */
+    display: inline-block; /* Affichage en ligne */
+    text-transform: uppercase; /* Texte en majuscules */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre */
+    transition: background-color 0.3s ease; /* Transition pour le changement de couleur */
+}
+
+.actual {
+    background-color: #2aa6a6; /* Couleur de fond */
+}
+
+button:hover {
+    background-color: #1e8e8e; /* Couleur de fond au survol */
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: 0.5fr 0.5fr;
+    gap: 10%;
+}
+
+#playerboards {
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+
+#playerboard {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-image: url('../../../resourcesGames/AZUL/img/playerborad_bg.png');
+    padding-bottom: 4px;
+    height: fit-content;
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Aligner le contenu à gauche */
+}
+
+#logo {
+    display: block;
+    margin: 0; /* Supprimer les marges */
+}
+
+#logo img {
+    width: 100px; /* Largeur de l'image */
+    height: auto; /* Hauteur de l'image */
+}
+
+#factories {
+    display: grid;
+    grid-template-columns: repeat(3, 0.2fr); /* 3 columns */
+}
+
+.factory {
+    border-radius: 50%;
+    margin: 5px;
+    padding: 10px;
+    background-image: url('../../../resourcesGames/AZUL/img/factory.png');
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    width: 100px; /* Largeur de l'image */
+    height: 100px; /* Hauteur de l'image */
+    display: flex;
+    justify-content: space-around;
+}
+
+.tile-left, .tile-right {
+    margin-top: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.matrix {
+    display: grid;
+    grid-template-columns: repeat(5, 50px); /* 5 columns */
+    grid-template-rows: repeat(5, 50px); /* 5 rows */
+    gap: 1px;
+    margin: 15px;
+}
+
+.wall-tile{
+    opacity: 30%;
+}
+
+
+.tile {
+    width: 40px;
+    height: 40px;
+    background-size: cover;
+    cursor: pointer;
+    border-radius: 10px;
+    
+}
+
+.board-tile {
+    border: 3px solid #ccc;
+    border-color: goldenrod;
+}
+
+#points {
+    display: grid;
+    grid-template-columns: repeat(7, 60px); /* 5 columns */
+    gap: 15px;
+}
+
+.door {
+    background-size: cover;
+    width: 80px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+#door1, #door2 {
+    background-image: url('../../../resourcesGames/AZUL/img/door1.png');
+}
+
+#door3, #door4, #door5 {
+    background-image: url('../../../resourcesGames/AZUL/img/door2.png');
+}
+
+#door6, #door7 {
+    background-image: url('../../../resourcesGames/AZUL/img/door3.png');
+}
+
+.matrices {
+    display: flex;
+}
+
+.color-empty {
+    background-image: url("../../../resourcesGames/AZUL/img/tiles_bg.jpg");
+}
+
+.color-black {
+    background-image: url("../../../resourcesGames/AZUL/img/black.png");
+}
+
+.color-white {
+    background-image: url("../../../resourcesGames/AZUL/img/white.png");
+}
+
+.color-yellow {
+    background-image: url("../../../resourcesGames/AZUL/img/yellow.png");
+}
+
+.color-blue {
+    background-image: url("../../../resourcesGames/AZUL/img/blue.png");
+}
+
+.color-red {
+    background-image: url("../../../resourcesGames/AZUL/img/red.png");
+}
+
+.color-one{
+    background-image: url("../../../resourcesGames/AZUL/img/first-player.svg");
+}
+
+.choosen {
+    border: 3px solid #ccc;
+    border-color: greenyellow;
+}
+
+.rules-content {
+    margin-top: 20px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.rules-content h3, h2 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.rules-content ul,
+.rules-content ol {
+    margin-left: 20px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 16px;
+    max-width: 600px;
+    box-shadow: var(--shadow);
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: black;
+}
+
+.center-factory {
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+    min-height: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    max-width: 600px;
+    gap: 10px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+   
+}
+
+/* Styles pour le popup d'avertissement */
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: red;
+    opacity: 0.9;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.popup .popup-content {
+    font-size: 16px;
+    text-align: center;
+}

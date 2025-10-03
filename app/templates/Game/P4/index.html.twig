@@ -1,0 +1,284 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Agora - Puissance 4{% endblock %}
+
+{% block body %}
+<div class="p4-container"> 
+    <!-- Navbar -->
+    <div class="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <img src="{{ asset('resourcesGames/P4/svg/logo.png') }}" alt="Logo">
+        </div>
+
+        <!-- Centered Players -->
+        <div class="centered-players">
+            <!-- Player 1 -->
+            <div class="player" id="player1">
+                <img src="{{ asset('resourcesGames/P4/svg/pdp1.png') }}" alt="Player 1">
+                <span>{{ game.player1.username }}</span>
+            </div>
+            <!-- VS Icon -->
+            <img src="{{ asset('resourcesGames/P4/svg/vs.svg') }}" alt="VS" class="swords-icon">
+            <!-- Player 2 -->
+            <div class="player" id="player2">
+                <img src="{{ asset('resourcesGames/P4/svg/pdp2.png') }}" alt="Player 2">
+                <span>{{ game.player2.username }}</span>
+            </div>
+        </div>
+
+        <!-- Home Button -->
+        <div class="home-button">
+            <button onclick="window.location.href='{{ path('app_home') }}'">Accueil</button>
+        </div>
+    </div>
+
+    <!-- Turn Indicator -->
+    <div class="title" id="turn-indicator">
+        <span>
+            {% if game.turn == 1 %}
+                <span style="color: red;">{{ game.player1.username }}</span>
+            {% else %}
+                <span style="color: yellow;">{{ game.player2.username }}</span>
+            {% endif %}
+        </span> à vous de jouer!
+    </div>
+
+    <!-- Game Grid -->
+    <div class="grille">
+        <div id="grid" class="grid">
+            {% for i in 1..42 %}
+                <div class="cell" data-column="{{ loop.index0 % 7 }}" onclick="addToken({{ game.id }}, {{ loop.index0 % 7 }})"></div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- End Game Modal -->
+    <div id="end-game-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <h2>Jeu terminé</h2>
+            <p id="winner-text"></p>
+            <div class="buttons">
+                <button class="confirm" onclick="restartGame()">Rejouer</button>
+                <button class="cancel" onclick="window.location.href='{{ path('app_home') }}'">Retour à l'accueil</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const redTokenSrc = "{{ asset('resourcesGames/P4/svg/Red.svg') }}";
+    const yellowTokenSrc = "{{ asset('resourcesGames/P4/svg/Yellow.svg') }}";
+    const gameId = {{ game.id }};
+    const player1 = '{{ game.player1.username|escape('js') }}';
+    const player2 = '{{ game.player2.username|escape('js') }}';
+    const currentUser = '{{ app.user.username|escape('js') }}';
+
+    function restartGame() {
+        fetch(`/game/p4/${gameId}/restart`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-CSRF-TOKEN': '{{ csrf_token('restart-game')|e('js') }}'
+            }
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                location.reload();
+            } else {
+                alert('Failed to restart the game: ' + data.message);
+            }
+        })
+        .catch(error => alert('An error occurred while restarting the game.'));
+    }
+
+    function fetchGrid() {
+        fetch(`/game/p4/${gameId}/grid`)
+            .then(response => response.json())
+            .then(data => handleGameResponse(data))
+            .catch(console.error);
+    }
+
+function updateGrid(grid) {
+    const gridElement = document.getElementById('grid');
+    gridElement.innerHTML = ''; // Clear the grid
+
+    grid.forEach((row, rowIndex) => {
+        row.forEach((cell, columnIndex) => {
+            const cellElement = document.createElement('div');
+            cellElement.classList.add('cell');
+            cellElement.dataset.column = columnIndex;
+            cellElement.id = `cell-${rowIndex}-${columnIndex}`;
+
+            if (cell === 1) {
+                cellElement.innerHTML = `<img src="${redTokenSrc}" alt="Red Token">`;
+            } else if (cell === 2) {
+                cellElement.innerHTML = `<img src="${yellowTokenSrc}" alt="Yellow Token">`;
+            }
+
+            cellElement.onclick = () => addToken(gameId, columnIndex);
+            gridElement.appendChild(cellElement);
+        });
+    });
+    
+}
+
+function updateTurnIndicator(turn) {
+    const turnIndicator = document.getElementById('turn-indicator');
+    const gridElement = document.getElementById('grid');
+
+    const isCurrentPlayerTurn = (turn === 1 && currentUser === player1) || (turn === 2 && currentUser === player2);
+
+    turnIndicator.innerHTML = turn === 1
+        ? `<span style="color: red;">${player1}</span> à vous de jouer!`
+        : `<span style="color: yellow;">${player2}</span> à vous de jouer!`;
+
+    turnIndicator.classList.add('fade-in');
+    setTimeout(() => turnIndicator.classList.remove('fade-in'), 500);
+
+    gridElement.classList.toggle('disabled', !isCurrentPlayerTurn);
+}
+
+    function addToken(gameId, column) {
+        fetch(`/game/p4/${gameId}/add-token`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-CSRF-TOKEN': '{{ csrf_token('add-token')|e('js') }}'
+            },
+            body: JSON.stringify({ column })
+        })
+        .then(response => response.json())
+        .then(data => handleGameResponse(data))
+        .catch(console.error);
+        new Audio('{{ asset("resourcesGames/P4/drop.wav") }}').play();
+    }
+
+    function handleGameResponse(response) {
+        if (response.success) {
+            updateGrid(response.grid);
+                applyHoverEffect();
+            if (response.winner) {
+                showEndGameModal(response.winner, response.winningCombination);
+            }
+        } else {
+            if (response.message === 'La partie est terminée!') {
+                showEndGameModal(response.winner, response.winningCombination);
+            } else {
+                alert(response.message);
+            }
+        }
+    }
+
+    function showEndGameModal(winner, winningCombination) {
+        const modal = document.getElementById('end-game-modal');
+        const winnerText = document.getElementById('winner-text');
+        const gridElement = document.getElementById('grid');
+
+        const winnerName = winner === 1 ? player1 : (winner === 2 ? player2 : null);
+        winnerText.textContent = winnerName ? `Gagnant: ${winnerName}` : 'Partie Null!';
+        modal.style.display = 'block';
+
+        if (winningCombination) {
+            winningCombination.forEach(([row, col]) => {
+                const cell = document.getElementById(`cell-${row}-${col}`);
+                if (cell) {
+                    cell.classList.add('winning-cell');
+                }
+            });
+        }
+
+        gridElement.classList.add('disabled');
+        new Audio('{{ asset("resourcesGames/P4/win.wav") }}').play();
+    }
+
+    function subscribeToMercure() {
+        const eventSource = new EventSource(
+            `{{ mercure(path('app_game_show_p4', {'id': game.id}))|escape('js') }}`
+        );
+
+        eventSource.onmessage = (event) => {
+            const data = JSON.parse(event.data);
+
+            if (data.type === 'restart') {
+                applyHoverEffect();
+            } else {
+                updateGrid(data.grid);
+                updateTurnIndicator(data.turn);
+                applyHoverEffect();
+
+                if (data.winner && data.winner !== 0) {
+                    showEndGameModal(data.winner, data.winningCombination);
+                    eventSource.close();
+                }
+            }
+        };
+
+        eventSource.onerror = () => setTimeout(subscribeToMercure, 5000);
+    }
+
+function applyHoverEffect() {
+    const grid = document.getElementById("grid");
+    const rows = 6;
+    const cols = 7;
+    const cells = Array.from(grid.children);
+
+    console.log("Applying hover effect to cells:", cells); // Debugging log
+
+    cells.forEach((cell, index) => {
+        const col = index % cols;
+
+        // Add event listeners for hover effects
+        cell.addEventListener("mouseenter", () => {
+            console.log(`Mouse entered column ${col}`); // Debugging log
+            highlightColumn(col);
+        });
+        cell.addEventListener("mouseleave", () => {
+            console.log(`Mouse left column ${col}`); // Debugging log
+            clearHighlights();
+        });
+    });
+
+    function highlightColumn(col) {
+        // Check if it's the current player's turn
+
+        // Determine the hover color based on the current player's turn
+        const turnIndicator = document.getElementById('turn-indicator');
+        const hoverColor = turnIndicator.querySelector('span').style.color === "red" 
+            ? "rgba(255, 0, 0, 0.3)" 
+            : "rgba(255, 255, 0, 0.3)";
+
+        // Highlight the entire column
+        for (let row = rows - 1; row >= 0; row--) {
+            const landingCell = cells[row * cols + col];
+            if (!landingCell.querySelector('img')) {
+                landingCell.style.backgroundColor = hoverColor; // Highlight the landing position
+                break;
+            }
+        }
+
+        // Highlight all cells in the column
+        cells.forEach((cell, index) => {
+            if (index % cols === col) {
+                cell.classList.add("hover");
+            }
+        });
+    }
+
+    function clearHighlights() {
+        // Remove hover effects from all cells
+        cells.forEach(cell => {
+            cell.classList.remove("hover");
+            cell.style.backgroundColor = ""; // Reset background color
+        });
+    }
+}
+
+    document.addEventListener('DOMContentLoaded', () => {
+        fetchGrid();
+        subscribeToMercure();
+        applyHoverEffect();
+    });
+</script>
+{% endblock %}

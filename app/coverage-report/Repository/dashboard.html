@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for /app/src/Repository</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../_css/bootstrap.min.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../_css/nv.d3.min.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../_css/style.css?v=9.2.31" rel="stylesheet" type="text/css">
+  <link href="../_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="../index.html">/app/src</a></li>
+         <li class="breadcrumb-item"><a href="index.html">Repository</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Platform/BoardRepository.php.html#19">App\Repository\Platform\BoardRepository</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/GameRepository.php.html#18">App\Repository\Platform\GameRepository</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/NotificationRepository.php.html#17">App\Repository\Platform\NotificationRepository</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/UserRepository.php.html#22">App\Repository\Platform\UserRepository</a></td><td class="text-right">3%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Platform/BoardRepository.php.html#19">App\Repository\Platform\BoardRepository</a></td><td class="text-right">870</td></tr>
+       <tr><td><a href="Platform/UserRepository.php.html#22">App\Repository\Platform\UserRepository</a></td><td class="text-right">140</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Platform/BoardRepository.php.html#21"><abbr title="App\Repository\Platform\BoardRepository::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/BoardRepository.php.html#57"><abbr title="App\Repository\Platform\BoardRepository::searchBoards">searchBoards</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/BoardRepository.php.html#109"><abbr title="App\Repository\Platform\BoardRepository::searchBoardsByGame">searchBoardsByGame</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/BoardRepository.php.html#159"><abbr title="App\Repository\Platform\BoardRepository::findBoardsByUserAndStatus">findBoardsByUserAndStatus</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/GameRepository.php.html#20"><abbr title="App\Repository\Platform\GameRepository::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/NotificationRepository.php.html#19"><abbr title="App\Repository\Platform\NotificationRepository::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/UserRepository.php.html#32"><abbr title="App\Repository\Platform\UserRepository::upgradePassword">upgradePassword</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/UserRepository.php.html#47"><abbr title="App\Repository\Platform\UserRepository::searchUsers">searchUsers</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Platform/UserRepository.php.html#73"><abbr title="App\Repository\Platform\UserRepository::countUsers">countUsers</abbr></a></td><td class="text-right">0%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Platform/BoardRepository.php.html#57"><abbr title="App\Repository\Platform\BoardRepository::searchBoards">searchBoards</abbr></a></td><td class="text-right">210</td></tr>
+       <tr><td><a href="Platform/BoardRepository.php.html#109"><abbr title="App\Repository\Platform\BoardRepository::searchBoardsByGame">searchBoardsByGame</abbr></a></td><td class="text-right">182</td></tr>
+       <tr><td><a href="Platform/UserRepository.php.html#47"><abbr title="App\Repository\Platform\UserRepository::searchUsers">searchUsers</abbr></a></td><td class="text-right">56</td></tr>
+       <tr><td><a href="Platform/UserRepository.php.html#32"><abbr title="App\Repository\Platform\UserRepository::upgradePassword">upgradePassword</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Platform/UserRepository.php.html#73"><abbr title="App\Repository\Platform\UserRepository::countUsers">countUsers</abbr></a></td><td class="text-right">6</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 9.2.31</a> using <a href="https://secure.php.net/" target="_top">PHP 8.3.4</a> and <a href="https://phpunit.de/">PHPUnit 9.6.17</a> at Fri May 23 11:38:50 UTC 2025.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="../_js/jquery.min.js?v=9.2.31" type="text/javascript"></script>
+  <script src="../_js/d3.min.js?v=9.2.31" type="text/javascript"></script>
+  <script src="../_js/nv.d3.min.js?v=9.2.31" type="text/javascript"></script>
+  <script type="text/javascript">
+$(document).ready(function() {
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#classCoverageDistribution svg')
+      .datum(getCoverageDistributionData([3,1,0,0,0,0,0,0,0,0,0,73], "Class Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#methodCoverageDistribution svg')
+      .datum(getCoverageDistributionData([9,0,0,0,0,0,0,0,0,0,0,76], "Method Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getCoverageDistributionData(data, label) {
+    var labels = [
+      '0%',
+      '0-10%',
+      '10-20%',
+      '20-30%',
+      '30-40%',
+      '40-50%',
+      '50-60%',
+      '60-70%',
+      '70-80%',
+      '80-90%',
+      '90-100%',
+      '100%'
+    ];
+    var values = [];
+    $.each(labels, function(key) {
+      values.push({x: labels[key], y: data[key]});
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Cyclomatic Complexity');
+
+    d3.select('#classComplexity svg')
+      .datum(getComplexityData([[100,1,"<a href=\"Game\/Azul\/GameAzulRepository.php.html#17\">App\\Repository\\Game\\Azul\\GameAzulRepository<\/a>"],[100,2,"<a href=\"Game\/Azul\/PersonalBoardAzulRepository.php.html#17\">App\\Repository\\Game\\Azul\\PersonalBoardAzulRepository<\/a>"],[100,2,"<a href=\"Game\/Azul\/PlayerAzulRepository.php.html#18\">App\\Repository\\Game\\Azul\\PlayerAzulRepository<\/a>"],[100,1,"<a href=\"Game\/DTO\/CardRepository.php.html#21\">App\\Repository\\Game\\DTO\\CardRepository<\/a>"],[100,1,"<a href=\"Game\/DTO\/ComponentRepository.php.html#21\">App\\Repository\\Game\\DTO\\ComponentRepository<\/a>"],[100,1,"<a href=\"Game\/DTO\/PawnRepository.php.html#21\">App\\Repository\\Game\\DTO\\PawnRepository<\/a>"],[100,1,"<a href=\"Game\/DTO\/TileRepository.php.html#21\">App\\Repository\\Game\\DTO\\TileRepository<\/a>"],[100,1,"<a href=\"Game\/DTO\/TokenRepository.php.html#21\">App\\Repository\\Game\\DTO\\TokenRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/BoardTileGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\BoardTileGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/BuyingTileGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\BuyingTileGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/CardGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\CardGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/CreatedResourceGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\CreatedResourceGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/DrawTilesGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\DrawTilesGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/GameGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\GameGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/MainBoardGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\MainBoardGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PawnGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\PawnGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PersonalBoardGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\PersonalBoardGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PlayerCardGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\PlayerCardGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PlayerGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\PlayerGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PlayerTileGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\PlayerTileGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PlayerTileResourceGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\PlayerTileResourceGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/ResourceGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\ResourceGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/SelectedResourceGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\SelectedResourceGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileActivationBonusGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\TileActivationBonusGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileActivationCostGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\TileActivationCostGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileBuyBonusGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\TileBuyBonusGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileBuyCostGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\TileBuyCostGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\TileGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/WarehouseGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\WarehouseGLMRepository<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/WarehouseLineGLMRepository.php.html#21\">App\\Repository\\Game\\Glenmore\\WarehouseLineGLMRepository<\/a>"],[100,1,"<a href=\"Game\/HelpRepository.php.html#21\">App\\Repository\\Game\\HelpRepository<\/a>"],[100,1,"<a href=\"Game\/LogRepository.php.html#21\">App\\Repository\\Game\\LogRepository<\/a>"],[100,2,"<a href=\"Game\/MessageRepository.php.html#21\">App\\Repository\\Game\\MessageRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/AnthillHoleMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\AnthillHoleMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/AnthillWorkerMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\AnthillWorkerMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/GameGoalMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\GameGoalMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/GameMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\GameMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/GardenWorkerMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\GardenWorkerMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/GoalMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\GoalMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/MainBoardMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\MainBoardMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/NurseMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\NurseMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PersonalBoardMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\PersonalBoardMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PheromonMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\PheromonMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PheromonTileMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\PheromonTileMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PlayerMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\PlayerMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PlayerResourceMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\PlayerResourceMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PreyMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\PreyMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/ResourceMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\ResourceMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/SeasonMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\SeasonMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/TileMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\TileMYRRepository<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/TileTypeMYRRepository.php.html#21\">App\\Repository\\Game\\Myrmes\\TileTypeMYRRepository<\/a>"],[100,0,"<a href=\"Game\/PlayerRepository.php.html#10\">App\\Repository\\Game\\PlayerRepository<\/a>"],[100,1,"<a href=\"Game\/Puissance4\/GameP4Repository.php.html#22\">App\\Repository\\Game\\Puissance4\\GameP4Repository<\/a>"],[100,1,"<a href=\"Game\/Puissance4\/GridP4Repository.php.html#22\">App\\Repository\\Game\\Puissance4\\GridP4Repository<\/a>"],[100,1,"<a href=\"Game\/Puissance4\/PlayerP4Repository.php.html#21\">App\\Repository\\Game\\Puissance4\\PlayerP4Repository<\/a>"],[100,1,"<a href=\"Game\/SixQP\/CardSixQPRepository.php.html#21\">App\\Repository\\Game\\SixQP\\CardSixQPRepository<\/a>"],[100,1,"<a href=\"Game\/SixQP\/ChosenCardSixQPRepository.php.html#21\">App\\Repository\\Game\\SixQP\\ChosenCardSixQPRepository<\/a>"],[100,1,"<a href=\"Game\/SixQP\/DiscardSixQPRepository.php.html#21\">App\\Repository\\Game\\SixQP\\DiscardSixQPRepository<\/a>"],[100,1,"<a href=\"Game\/SixQP\/GameSixQPRepository.php.html#21\">App\\Repository\\Game\\SixQP\\GameSixQPRepository<\/a>"],[100,1,"<a href=\"Game\/SixQP\/PlayerSixQPRepository.php.html#22\">App\\Repository\\Game\\SixQP\\PlayerSixQPRepository<\/a>"],[100,1,"<a href=\"Game\/SixQP\/RowSixQPRepository.php.html#21\">App\\Repository\\Game\\SixQP\\RowSixQPRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/CardCostSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\CardCostSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/DevelopmentCardsSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\DevelopmentCardsSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/DrawCardsSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\DrawCardsSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/GameSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\GameSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/MainBoardSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\MainBoardSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/NobleTileSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\NobleTileSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/PersonalBoardSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\PersonalBoardSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/PlayerCardSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\PlayerCardSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/PlayerSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\PlayerSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/RowSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\RowSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/SelectedTokenSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\SelectedTokenSPLRepository<\/a>"],[100,1,"<a href=\"Game\/Splendor\/TokenSPLRepository.php.html#21\">App\\Repository\\Game\\Splendor\\TokenSPLRepository<\/a>"],[0,29,"<a href=\"Platform\/BoardRepository.php.html#19\">App\\Repository\\Platform\\BoardRepository<\/a>"],[0,1,"<a href=\"Platform\/GameRepository.php.html#18\">App\\Repository\\Platform\\GameRepository<\/a>"],[0,1,"<a href=\"Platform\/NotificationRepository.php.html#17\">App\\Repository\\Platform\\NotificationRepository<\/a>"],[3.8461538461538463,12,"<a href=\"Platform\/UserRepository.php.html#22\">App\\Repository\\Platform\\UserRepository<\/a>"]], 'Class Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Method Complexity');
+
+    d3.select('#methodComplexity svg')
+      .datum(getComplexityData([[100,1,"<a href=\"Game\/Azul\/GameAzulRepository.php.html#19\">App\\Repository\\Game\\Azul\\GameAzulRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Azul\/PersonalBoardAzulRepository.php.html#19\">App\\Repository\\Game\\Azul\\PersonalBoardAzulRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Azul\/PersonalBoardAzulRepository.php.html#23\">App\\Repository\\Game\\Azul\\PersonalBoardAzulRepository::findByPlayerId<\/a>"],[100,1,"<a href=\"Game\/Azul\/PlayerAzulRepository.php.html#20\">App\\Repository\\Game\\Azul\\PlayerAzulRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Azul\/PlayerAzulRepository.php.html#25\">App\\Repository\\Game\\Azul\\PlayerAzulRepository::findByUsernameAndGame<\/a>"],[100,1,"<a href=\"Game\/DTO\/CardRepository.php.html#23\">App\\Repository\\Game\\DTO\\CardRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/DTO\/ComponentRepository.php.html#23\">App\\Repository\\Game\\DTO\\ComponentRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/DTO\/PawnRepository.php.html#23\">App\\Repository\\Game\\DTO\\PawnRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/DTO\/TileRepository.php.html#23\">App\\Repository\\Game\\DTO\\TileRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/DTO\/TokenRepository.php.html#23\">App\\Repository\\Game\\DTO\\TokenRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/BoardTileGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\BoardTileGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/BuyingTileGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\BuyingTileGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/CardGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\CardGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/CreatedResourceGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\CreatedResourceGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/DrawTilesGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\DrawTilesGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/GameGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\GameGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/MainBoardGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\MainBoardGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PawnGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\PawnGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PersonalBoardGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\PersonalBoardGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PlayerCardGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\PlayerCardGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PlayerGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\PlayerGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PlayerTileGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\PlayerTileGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/PlayerTileResourceGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\PlayerTileResourceGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/ResourceGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\ResourceGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/SelectedResourceGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\SelectedResourceGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileActivationBonusGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\TileActivationBonusGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileActivationCostGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\TileActivationCostGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileBuyBonusGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\TileBuyBonusGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileBuyCostGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\TileBuyCostGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/TileGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\TileGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/WarehouseGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\WarehouseGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Glenmore\/WarehouseLineGLMRepository.php.html#23\">App\\Repository\\Game\\Glenmore\\WarehouseLineGLMRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/HelpRepository.php.html#23\">App\\Repository\\Game\\HelpRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/LogRepository.php.html#23\">App\\Repository\\Game\\LogRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/MessageRepository.php.html#23\">App\\Repository\\Game\\MessageRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/MessageRepository.php.html#32\">App\\Repository\\Game\\MessageRepository::findByGame<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/AnthillHoleMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\AnthillHoleMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/AnthillWorkerMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\AnthillWorkerMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/GameGoalMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\GameGoalMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/GameMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\GameMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/GardenWorkerMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\GardenWorkerMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/GoalMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\GoalMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/MainBoardMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\MainBoardMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/NurseMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\NurseMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PersonalBoardMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\PersonalBoardMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PheromonMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\PheromonMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PheromonTileMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\PheromonTileMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PlayerMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\PlayerMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PlayerResourceMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\PlayerResourceMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/PreyMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\PreyMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/ResourceMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\ResourceMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/SeasonMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\SeasonMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/TileMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\TileMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Myrmes\/TileTypeMYRRepository.php.html#23\">App\\Repository\\Game\\Myrmes\\TileTypeMYRRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Puissance4\/GameP4Repository.php.html#24\">App\\Repository\\Game\\Puissance4\\GameP4Repository::__construct<\/a>"],[100,1,"<a href=\"Game\/Puissance4\/GridP4Repository.php.html#24\">App\\Repository\\Game\\Puissance4\\GridP4Repository::__construct<\/a>"],[100,1,"<a href=\"Game\/Puissance4\/PlayerP4Repository.php.html#23\">App\\Repository\\Game\\Puissance4\\PlayerP4Repository::__construct<\/a>"],[100,1,"<a href=\"Game\/SixQP\/CardSixQPRepository.php.html#23\">App\\Repository\\Game\\SixQP\\CardSixQPRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/SixQP\/ChosenCardSixQPRepository.php.html#23\">App\\Repository\\Game\\SixQP\\ChosenCardSixQPRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/SixQP\/DiscardSixQPRepository.php.html#23\">App\\Repository\\Game\\SixQP\\DiscardSixQPRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/SixQP\/GameSixQPRepository.php.html#23\">App\\Repository\\Game\\SixQP\\GameSixQPRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/SixQP\/PlayerSixQPRepository.php.html#24\">App\\Repository\\Game\\SixQP\\PlayerSixQPRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/SixQP\/RowSixQPRepository.php.html#23\">App\\Repository\\Game\\SixQP\\RowSixQPRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/CardCostSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\CardCostSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/DevelopmentCardsSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\DevelopmentCardsSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/DrawCardsSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\DrawCardsSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/GameSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\GameSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/MainBoardSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\MainBoardSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/NobleTileSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\NobleTileSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/PersonalBoardSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\PersonalBoardSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/PlayerCardSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\PlayerCardSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/PlayerSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\PlayerSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/RowSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\RowSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/SelectedTokenSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\SelectedTokenSPLRepository::__construct<\/a>"],[100,1,"<a href=\"Game\/Splendor\/TokenSPLRepository.php.html#23\">App\\Repository\\Game\\Splendor\\TokenSPLRepository::__construct<\/a>"],[0,1,"<a href=\"Platform\/BoardRepository.php.html#21\">App\\Repository\\Platform\\BoardRepository::__construct<\/a>"],[0,14,"<a href=\"Platform\/BoardRepository.php.html#57\">App\\Repository\\Platform\\BoardRepository::searchBoards<\/a>"],[0,13,"<a href=\"Platform\/BoardRepository.php.html#109\">App\\Repository\\Platform\\BoardRepository::searchBoardsByGame<\/a>"],[0,1,"<a href=\"Platform\/BoardRepository.php.html#159\">App\\Repository\\Platform\\BoardRepository::findBoardsByUserAndStatus<\/a>"],[0,1,"<a href=\"Platform\/GameRepository.php.html#20\">App\\Repository\\Platform\\GameRepository::__construct<\/a>"],[0,1,"<a href=\"Platform\/NotificationRepository.php.html#19\">App\\Repository\\Platform\\NotificationRepository::__construct<\/a>"],[100,1,"<a href=\"Platform\/UserRepository.php.html#24\">App\\Repository\\Platform\\UserRepository::__construct<\/a>"],[0,2,"<a href=\"Platform\/UserRepository.php.html#32\">App\\Repository\\Platform\\UserRepository::upgradePassword<\/a>"],[0,7,"<a href=\"Platform\/UserRepository.php.html#47\">App\\Repository\\Platform\\UserRepository::searchUsers<\/a>"],[0,2,"<a href=\"Platform\/UserRepository.php.html#73\">App\\Repository\\Platform\\UserRepository::countUsers<\/a>"]], 'Method Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getComplexityData(data, label) {
+    var values = [];
+    $.each(data, function(key) {
+      var value = Math.round(data[key][0]*100) / 100;
+      values.push({
+        x: value,
+        y: data[key][1],
+        class: data[key][2],
+        size: 0.05,
+        shape: 'diamond'
+      });
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+});
+  </script>
+ </body>
+</html>

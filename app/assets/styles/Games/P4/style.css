@@ -1,0 +1,321 @@
+@import url("https://fonts.googleapis.com/css2?family=Skranji&display=swap");
+.p4-container {
+    background-color: #1D3557;
+    font-family: 'Skranji', cursive;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.player-color {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+.navbar {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 80rem;
+    border-radius: 9999px;
+    font-size: 1.5rem;
+    font-family: 'Skranji', cursive;
+
+    color: #1D3557;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 30px;
+}
+
+.navbar .centered-players {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 0;
+}
+
+.navbar .centered-players .player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.navbar .centered-players .swords-icon {
+    width: 5rem;
+    height: 5rem;
+}
+
+.title {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.25rem;
+    margin-bottom: 2rem;
+    font-family: 'Skranji', cursive;
+
+}
+
+.grille {
+    background-color: #457B9D;
+    padding: 1rem;
+    border-radius: 34px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.grille #grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(3.5rem, 1fr));
+    gap: 0.5rem;
+    padding: 3rem;
+}
+
+.grille #grid .cell {
+    background-color: #ffffff;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.grille #grid  .hover {
+    border: 2px solid red;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 600px;
+    top: 0;
+    margin-top: 30px;
+    width: 50%;
+    height: 50%;
+    /* background: linear-gradient(#113156, #070731); */
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: #457B9D; /* Match the grid background */
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 5px 6px 0px -2px #1D3557, -6px 5px 0px -2px #1D3557,
+        0px -2px 0px 2px #A8DADC, 0px 10px 0px 0px #1D3557,
+        0px -10px 0px 1px #A8DADC, 0px 0px 180px 90px #1D3557;
+    width: 640px;
+    text-align: center;
+}
+
+.modal-content h2 {
+    font-family: "Skranji", cursive;
+    font-size: 2.5rem;
+    color: #F1FAEE; /* Light text for contrast */
+    margin-bottom: 20px;
+}
+
+.modal-content p {
+    font-family: "Skranji", cursive;
+    font-size: 1.5rem;
+    color: #1D3557; /* Dark blue for text */
+    margin-bottom: 40px;
+}
+
+.modal-content .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.modal-content .buttons button {
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid #1D3557;
+    font-family: "Skranji", cursive;
+    color: #F1FAEE; /* Light text */
+    font-size: 1.5rem;
+    text-shadow: 1px 2px 3px #000000;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+.modal-content .buttons button.confirm {
+    background: linear-gradient(#A8DADC, #457B9D); /* Match the grid colors */
+    box-shadow: 0px 0px 0px 4px #1D3557, 0px 2px 0px 3px #A8DADC;
+}
+
+.modal-content .buttons button.confirm:hover {
+    box-shadow: 0px 0px 0px 4px #1D3557, 0px 2px 0px 3px #A8DADC,
+        inset 2px 2px 10px 3px #457B9D;
+}
+
+.modal-content .buttons button.cancel {
+    background: linear-gradient(#E63946, #A4161A); /* Red tones for cancel */
+    box-shadow: 0px 0px 0px 4px #1D3557, 0px 2px 0px 3px #E63946;
+}
+
+.modal-content .buttons button.cancel:hover {
+    box-shadow: 0px 0px 0px 4px #1D3557, 0px 2px 0px 3px #E63946,
+        inset 2px 2px 10px 3px #A4161A;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.modal-content button {
+    background-color: #1D3557; /* Dark blue background */
+    color: #ffffff; /* White text */
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin: 10px; /* Add spacing between buttons */
+}
+
+.modal-content button:hover {
+    background-color: #457B9D; /* Lighter blue on hover */
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+.modal-content button:active {
+    background-color: #1A2E47; /* Even darker blue when clicked */
+    transform: scale(0.95); /* Slight shrink effect */
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.winning-cell {
+    background-color: rgb(187, 255, 0) !important;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.grid.disabled {
+    pointer-events: none; /* Disable clicks */
+}
+
+.token {
+    width: 100%;
+    height: 100%;
+    position: absolute; /* Start as absolute for animation */
+    top: 0;
+    left: 0;
+    transition: top 0.5s ease-in; /* Smooth drop animation */
+}
+
+.falling {
+    animation: drop 0.3s ease-in forwards;
+}
+
+@keyframes drop {
+    from {
+        transform: translateY(-100%); /* Start above the grid */
+    }
+    to {
+        transform: translateY(0); /* End at the correct position */
+    }
+}
+
+
+#turn-indicator {
+    font-family: 'Skranji', cursive;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.cell.hover {
+    border: 2px dashed rgba(0, 0, 0, 0.2); /* Dashed border for hover effect */
+    transition: border 0.2s ease-in-out; /* Smooth transition */
+}
+
+
+.home-button {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0; /* Add some spacing around the button */
+    margin-right:50px ;
+}
+
+.home-button button {
+    background-color: #1D3557; /* Dark blue background */
+    color: #F1FAEE; /* Light text */
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-family: 'Skranji', cursive;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.home-button button:hover {
+    background-color: #457B9D; /* Lighter blue on hover */
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+.home-button button:active {
+    background-color: #1A2E47; /* Even darker blue when clicked */
+    transform: scale(0.95); /* Slight shrink effect */
+}
